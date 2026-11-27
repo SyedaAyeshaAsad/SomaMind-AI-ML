@@ -1,0 +1,22 @@
+
+# Data processing
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+plotly
+
+# Web application
+streamlit
+
+# Interactive notebooks
+jupyter
+ipykernel
+
+# Automated testing
+pytest
