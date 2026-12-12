@@ -4,16 +4,50 @@ import "./App.css";
 
 function App() {
   const [description, setDescription] = useState("");
-  const [showResults, setShowResults] = useState(false);
+  const [result, setResult] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleCheckIn = (event) => {
+  const handleCheckIn = async (event) => {
     event.preventDefault();
 
-    if (description.trim() === "") {
+    if (!description.trim()) {
+      setError("Please describe how you are feeling.");
+      setResult(null);
       return;
     }
 
-    setShowResults(true);
+    setLoading(true);
+    setError("");
+    setResult(null);
+
+    try {
+      const response = await fetch("http://127.0.0.1:8000/predict", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ text: description }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Unable to get suggestions. Please try again.");
+      }
+
+      const data = await response.json();
+
+      if (data.status === "success") {
+        setResult(data);
+      } else {
+        setError(data.message || "Please describe your experience in more detail.");
+      }
+    } catch (err) {
+      setError(
+        "Could not connect to the AI service. Please check that the backend is running."
+      );
+    } finally {
+      setLoading(false);
+    }
   };
 
   const categories = [
@@ -24,6 +58,12 @@ function App() {
     "Low Energy",
     "General Fatigue",
   ];
+
+  const formatCategory = (category) =>
+    category
+      .split("_")
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(" ");
 
   return (
     <div className="app">
@@ -64,7 +104,8 @@ function App() {
               value={description}
               onChange={(event) => {
                 setDescription(event.target.value);
-                setShowResults(false);
+                setResult(null);
+                setError("");
               }}
               placeholder="For example: My neck feels stiff after sitting at my desk for several hours..."
               rows="5"
@@ -72,28 +113,37 @@ function App() {
 
             <div className="form-footer">
               <span>Share as much or as little as you like.</span>
-              <button type="submit">Get Suggestions →</button>
+              <button type="submit" disabled={loading}>
+                {loading ? "Analysing..." : "Get Suggestions →"}
+              </button>
             </div>
           </form>
         </section>
 
-        {showResults && (
+        {error && (
+          <div className="result-notice">
+            <span>Message</span>
+            <p>{error}</p>
+          </div>
+        )}
+
+        {result && (
           <section className="results-section">
             <div className="result-notice">
-              <span>Sample result</span>
+              <span>AI model result</span>
               <p>
-                This is a temporary demonstration.
-                The trained ML model will generate actual predictions later.
+                Your description was analysed by the trained machine learning
+                model.
               </p>
             </div>
 
             <div className="result-card">
-              <p className="eyebrow">DEMO WELLNESS CATEGORY</p>
-              <h2>Neck Stiffness</h2>
+              <p className="eyebrow">PREDICTED WELLNESS CATEGORY</p>
+              <h2>{formatCategory(result.category)}</h2>
               <p>
-                Your description has been submitted.
-                This example result is fixed and is not an ML prediction.
+                Model confidence: {(result.confidence * 100).toFixed(2)}%
               </p>
+              <p>{result.message}</p>
             </div>
 
             <h2 className="recommendation-title">
@@ -104,19 +154,31 @@ function App() {
               <div className="recommendation-card">
                 <span className="recommendation-icon">↗</span>
                 <h3>Move</h3>
-                <p>Take a short movement break and gently move your neck within a comfortable range.</p>
+                <ul>
+                  {result.recommendations.move.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
               </div>
 
               <div className="recommendation-card">
                 <span className="recommendation-icon">◎</span>
                 <h3>Reset</h3>
-                <p>Step away from your screen and take a few slow, relaxed breaths.</p>
+                <ul>
+                  {result.recommendations.reset.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
               </div>
 
               <div className="recommendation-card">
                 <span className="recommendation-icon">♡</span>
                 <h3>Nourish</h3>
-                <p>Take a moment to drink some water and check your hydration.</p>
+                <ul>
+                  {result.recommendations.nourish.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
               </div>
             </div>
           </section>
@@ -126,7 +188,7 @@ function App() {
           <p className="eyebrow">WHAT WE FOCUS ON</p>
           <h2>Everyday wellness areas</h2>
           <p className="category-description">
-            The application will use these six predefined categories
+            The application uses six predefined categories
             to organise user descriptions.
           </p>
 

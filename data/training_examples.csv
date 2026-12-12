@@ -1,0 +1,312 @@
+text,label
+
+"My head feels uncomfortable after working on my laptop",headache
+"I have a headache after looking at my computer screen",headache
+"My head starts aching after long study sessions",headache
+"I feel pressure around my forehead after working",headache
+"My head feels heavy after spending hours reading",headache
+"I often experience head discomfort after screen time",headache
+"After a busy day at university my head starts hurting",headache
+"I have a headache after concentrating on my assignments",headache
+"My head feels painful after a long video meeting",headache
+"I notice head discomfort when I work for several hours",headache
+"My forehead feels tense after staring at the monitor",headache
+"I feel a dull ache in my head after studying all afternoon",headache
+"My head starts hurting when I spend too much time at my desk",headache
+"I experience head discomfort after using my laptop continuously",headache
+"I have an uncomfortable feeling in my head after reading",headache
+"My head feels sore after a long day of computer work",headache
+"I sometimes get a headache during long working hours",headache
+"After looking at screens all day my head feels uncomfortable",headache
+"I feel pressure in my head after completing university work",headache
+"My head aches when I spend too long focusing on a screen",headache
+"My head hurts after spending hours reading on my laptop.",headache
+"I feel pressure around my forehead after a long day of studying.",headache
+"My head starts aching when I work in front of a bright screen.",headache
+"I have a headache and my eyes feel strained after computer work.",headache
+"My head feels heavy after concentrating on assignments for hours.",headache
+"I experience a dull headache towards the end of my working day.",headache
+"I have a headache after attending several online meetings.",headache
+"My forehead feels tight and uncomfortable while studying.",headache
+"I notice a headache when I spend too much time looking at my phone.",headache
+"My head hurts and I need some quiet time away from my screen.",headache
+"I feel discomfort around my temples after working for a long time.",headache
+"I have a mild headache after reading documents all afternoon.",headache
+"My head feels painful after a long session of computer work.",headache
+"I experience head discomfort when I do not take breaks from studying.",headache
+"I have a headache and feel sensitive to the bright monitor.",headache
+"My head starts hurting after several hours of screen exposure.",headache
+"I feel pressure in my head after a busy day at university.",headache
+"I have a headache after spending most of the day indoors working.",headache
+"My head aches when I concentrate on small text for too long.",headache
+"I feel a dull pain in my head after completing a long assignment.",headache
+"I have head discomfort after switching between different screens all day.",headache
+"My forehead hurts after working continuously without a proper break.",headache
+"I experience headaches towards the evening after a full day of desk work.",headache
+"My head feels uncomfortable after looking at my laptop for several hours.",headache
+"I feel pressure around my head after a demanding study session.",headache
+"I have a headache and feel that I need to rest my eyes.",headache
+"My head hurts after spending too much time reading on a digital device.",headache
+"I notice discomfort in my head after a long period of concentration.",headache
+"I feel a headache developing after working on my computer all morning.",headache
+"My head feels sore after a long day of studying and screen time.",headache
+
+"My neck feels stiff after sitting at my desk for hours",neck_stiffness
+"I find it difficult to turn my neck comfortably",neck_stiffness
+"My neck feels tight after working on my computer",neck_stiffness
+"I notice stiffness around my neck after studying",neck_stiffness
+"My neck feels uncomfortable after looking down at my laptop",neck_stiffness
+"I have difficulty relaxing my neck after a long workday",neck_stiffness
+"My neck feels restricted when I move my head",neck_stiffness
+"I experience neck stiffness after attending long meetings",neck_stiffness
+"My neck feels tight when I wake up in the morning",neck_stiffness
+"I have a stiff neck after spending hours reading",neck_stiffness
+"My neck feels uncomfortable after using my phone for too long",neck_stiffness
+"I notice tightness in my neck while working at my desk",neck_stiffness
+"My neck feels stiff after a full day of university classes",neck_stiffness
+"I struggle to move my head comfortably after sitting",neck_stiffness
+"My neck feels tense after concentrating on my screen",neck_stiffness
+"I experience stiffness in my neck during long study sessions",neck_stiffness
+"My neck feels restricted after working on assignments",neck_stiffness
+"I feel tightness in my neck after prolonged computer use",neck_stiffness
+"My neck becomes stiff when I sit in one position for too long",neck_stiffness
+"I notice discomfort and stiffness around my neck in the evening",neck_stiffness
+
+"My neck feels tight after working at my desk all morning.",neck_stiffness
+"I experience neck stiffness when looking down at my laptop.",neck_stiffness
+"My neck feels uncomfortable after studying for several hours.",neck_stiffness
+"I have difficulty relaxing my neck after a long workday.",neck_stiffness
+"My neck feels stiff when I wake up after a long day of computer work.",neck_stiffness
+"I notice tension in my neck after attending online meetings.",neck_stiffness
+"My neck feels restricted after sitting in one position for too long.",neck_stiffness
+"I experience stiffness at the back of my neck while studying.",neck_stiffness
+"My neck becomes uncomfortable when I use my phone for extended periods.",neck_stiffness
+"I feel tightness around my neck after working on assignments.",neck_stiffness
+"My neck feels sore after spending most of the day at my computer.",neck_stiffness
+"I have neck discomfort after looking at a screen without taking breaks.",neck_stiffness
+"My neck feels tense after a busy day of desk work.",neck_stiffness
+"I experience stiffness when turning my head after sitting for hours.",neck_stiffness
+"My neck feels tired after concentrating on my laptop all afternoon.",neck_stiffness
+"I notice tightness in my neck and need to change my sitting position.",neck_stiffness
+"My neck feels uncomfortable after reading with my head tilted down.",neck_stiffness
+"I have stiffness around my neck after a long study session.",neck_stiffness
+"My neck feels tight after working continuously without moving.",neck_stiffness
+"I experience neck tension after spending too much time at my workstation.",neck_stiffness
+"My neck feels stiff after several hours of online classes.",neck_stiffness
+"I notice discomfort in my neck when I sit with poor posture.",neck_stiffness
+"My neck feels restricted after a long period of screen use.",neck_stiffness
+"I have tightness around my neck towards the end of the day.",neck_stiffness
+"My neck becomes stiff when I stay in the same position while working.",neck_stiffness
+"I feel tension in my neck after using my computer for a long time.",neck_stiffness
+"My neck feels uncomfortable after spending the evening studying.",neck_stiffness
+"I experience neck stiffness after working at a desk without movement breaks.",neck_stiffness
+"My neck feels tight when I spend too much time looking at my monitor.",neck_stiffness
+"I notice neck discomfort after a full day of computer-based tasks.",neck_stiffness
+
+"My shoulders feel tense after working at my desk",shoulder_tension
+"I notice tightness around my shoulders after studying",shoulder_tension
+"My shoulders feel heavy after a long day at the computer",shoulder_tension
+"I feel tension across my upper shoulders",shoulder_tension
+"My shoulders feel uncomfortable after sitting for hours",shoulder_tension
+"I experience shoulder tightness after working on my laptop",shoulder_tension
+"My upper shoulders feel tense after long meetings",shoulder_tension
+"I notice stiffness around my shoulders during study sessions",shoulder_tension
+"My shoulders feel tight after spending the day at my desk",shoulder_tension
+"I feel discomfort around my shoulders after computer work",shoulder_tension
+"My shoulders become tense when I concentrate for a long time",shoulder_tension
+"I have tightness in my shoulders after using my laptop",shoulder_tension
+"My shoulder area feels uncomfortable after a busy workday",shoulder_tension
+"I feel tension around my shoulder muscles after studying",shoulder_tension
+"My shoulders feel stiff after sitting in one position",shoulder_tension
+"I notice heaviness in my shoulders during long working hours",shoulder_tension
+"My upper shoulder area feels tight in the evening",shoulder_tension
+"I experience tension in my shoulders after reading for hours",shoulder_tension
+"My shoulders feel uncomfortable after a full day of university work",shoulder_tension
+"I feel tightness across my shoulders after prolonged screen time",shoulder_tension
+
+"My shoulders feel tense after working at my computer all day.",shoulder_tension
+"I notice tightness around my shoulders after studying for hours.",shoulder_tension
+"My upper shoulders feel stiff after attending online meetings.",shoulder_tension
+"I feel tension between my neck and shoulders after desk work.",shoulder_tension
+"My shoulders feel uncomfortable after sitting without movement breaks.",shoulder_tension
+"I have tight shoulders after spending the afternoon on my laptop.",shoulder_tension
+"My shoulder muscles feel tense after a long working day.",shoulder_tension
+"I notice stiffness around both shoulders while studying.",shoulder_tension
+"My shoulders feel heavy after working at my desk for several hours.",shoulder_tension
+"I experience shoulder tension when I concentrate on computer tasks.",shoulder_tension
+"My upper back and shoulders feel tight after a day of screen work.",shoulder_tension
+"I feel discomfort around my shoulders after using my computer continuously.",shoulder_tension
+"My shoulders become tense when I sit in the same position for too long.",shoulder_tension
+"I notice tightness in my shoulder muscles after a long study session.",shoulder_tension
+"My shoulders feel stiff after working with a keyboard all day.",shoulder_tension
+"I have tension around my shoulder blades after sitting for hours.",shoulder_tension
+"My shoulders feel tight towards the end of my workday.",shoulder_tension
+"I experience stiffness in my upper shoulders after online classes.",shoulder_tension
+"My shoulders feel tense when I spend too much time looking at a screen.",shoulder_tension
+"I notice shoulder discomfort after completing several hours of desk work.",shoulder_tension
+"My shoulder muscles feel tired after a long day at my workstation.",shoulder_tension
+"I feel tightness in my shoulders after working without taking breaks.",shoulder_tension
+"My shoulders feel uncomfortable after spending the evening studying.",shoulder_tension
+"I experience tension around my shoulders while using my laptop.",shoulder_tension
+"My upper shoulder area feels stiff after prolonged sitting.",shoulder_tension
+"I feel my shoulders tightening after several hours of computer work.",shoulder_tension
+"My shoulders are tense after a busy day of office tasks.",shoulder_tension
+"I notice shoulder tightness when I maintain the same posture for too long.",shoulder_tension
+"My shoulder area feels stiff after a full day of studying.",shoulder_tension
+"I feel tension in my shoulders after working at a desk all afternoon.",shoulder_tension
+
+"My lower back feels uncomfortable after sitting for hours",back_discomfort
+"I feel stiffness in my back after working at my desk",back_discomfort
+"My back feels uncomfortable after a long study session",back_discomfort
+"I notice lower back discomfort after using my laptop",back_discomfort
+"My back feels tired after sitting all day",back_discomfort
+"I experience discomfort in my lower back after working",back_discomfort
+"My back feels stiff after spending hours studying",back_discomfort
+"I feel pressure in my lower back after sitting too long",back_discomfort
+"My lower back feels uncomfortable after a long meeting",back_discomfort
+"I notice back discomfort after working on assignments",back_discomfort
+"My back feels tight after sitting in one position",back_discomfort
+"I experience lower back discomfort during long working hours",back_discomfort
+"My back feels uncomfortable after a full day at university",back_discomfort
+"I feel stiffness in my lower back when I stand up after sitting",back_discomfort
+"My lower back feels tired after computer work",back_discomfort
+"I notice discomfort in my back after prolonged sitting",back_discomfort
+"My back feels stiff after a day of desk work",back_discomfort
+"I experience back discomfort after reading for several hours",back_discomfort
+"My lower back feels uncomfortable in the evening after work",back_discomfort
+"I feel back discomfort after spending most of the day sitting",back_discomfort
+
+"My lower back feels uncomfortable after sitting at my desk for hours.",back_discomfort
+"I experience back discomfort after studying in the same position all afternoon.",back_discomfort
+"My back feels stiff after a long day of computer work.",back_discomfort
+"I notice lower back tension after sitting through several online classes.",back_discomfort
+"My back feels uncomfortable when I remain seated for too long.",back_discomfort
+"I have stiffness in my lower back after working at my laptop.",back_discomfort
+"My back starts feeling uncomfortable towards the end of my workday.",back_discomfort
+"I feel pressure in my lower back after several hours of studying.",back_discomfort
+"My back feels tired after sitting at my workstation all morning.",back_discomfort
+"I notice discomfort in my back when I do not take movement breaks.",back_discomfort
+"My lower back feels tight after completing a long assignment.",back_discomfort
+"I experience back stiffness after spending most of the day indoors working.",back_discomfort
+"My back feels sore after sitting in one position while using my computer.",back_discomfort
+"I have lower back discomfort after attending online meetings for hours.",back_discomfort
+"My back feels uncomfortable after prolonged desk work.",back_discomfort
+"I notice stiffness in my back after reading and studying for a long time.",back_discomfort
+"My lower back feels tense after a full day at the office.",back_discomfort
+"I feel back discomfort when I sit without changing my position.",back_discomfort
+"My back feels stiff after working continuously at my desk.",back_discomfort
+"I experience lower back discomfort after a long study session.",back_discomfort
+"My back feels uncomfortable after spending the evening on my laptop.",back_discomfort
+"I notice tension in my lower back after several hours of sitting.",back_discomfort
+"My back feels strained after working at a computer all afternoon.",back_discomfort
+"I have back discomfort after sitting through a long university lecture.",back_discomfort
+"My lower back feels stiff when I stand up after sitting for hours.",back_discomfort
+"I experience back tightness after a day of computer-based tasks.",back_discomfort
+"My back feels uncomfortable after working without regular breaks.",back_discomfort
+"I notice lower back stiffness after spending too much time studying.",back_discomfort
+"My back feels tired and uncomfortable after a long office day.",back_discomfort
+"I feel stiffness in my lower back after prolonged sitting.",back_discomfort
+
+"I feel low on energy this morning",low_energy
+"I am struggling to feel energetic today",low_energy
+"I feel sluggish after spending hours studying",low_energy
+"I have little energy to start my daily tasks",low_energy
+"I feel less active than usual today",low_energy
+"I am finding it difficult to get motivated to work",low_energy
+"My energy levels feel low this afternoon",low_energy
+"I feel slow and unenergetic after lunch",low_energy
+"I am struggling to concentrate because I feel sluggish",low_energy
+"I do not have much energy for my usual activities",low_energy
+"I feel less energetic after a long day of classes",low_energy
+"I find it difficult to get started with my assignments",low_energy
+"I feel drained after spending several hours at my computer",low_energy
+"My energy seems lower than it normally is",low_energy
+"I feel unmotivated and low on energy today",low_energy
+"I am having trouble staying active during the afternoon",low_energy
+"I feel sluggish while working on my university tasks",low_energy
+"I have very little energy to focus on my work",low_energy
+"I feel less energetic after a busy morning",low_energy
+"I am finding it hard to maintain my usual energy levels",low_energy
+
+"My energy feels low after working at my computer all day.",low_energy
+"I feel tired and struggle to concentrate on my university assignments.",low_energy
+"I have very little energy after a busy day of studying.",low_energy
+"I feel sluggish when I try to complete my daily tasks.",low_energy
+"I find it difficult to stay focused because I feel low on energy.",low_energy
+"I feel drained after attending several online meetings.",low_energy
+"I struggle to stay active during the afternoon because I feel tired.",low_energy
+"I have low energy after spending many hours sitting at my desk.",low_energy
+"I feel less motivated to complete my work because I am tired.",low_energy
+"My energy levels drop after a long study session.",low_energy
+"I feel exhausted when trying to concentrate on computer tasks.",low_energy
+"I have difficulty focusing because I feel mentally tired.",low_energy
+"I feel slow and tired during my usual afternoon activities.",low_energy
+"I lack energy after spending most of the day working indoors.",low_energy
+"I feel worn out after completing several hours of university work.",low_energy
+"I am struggling to find the energy to finish my daily tasks.",low_energy
+"I feel tired and unfocused after a long day at my workstation.",low_energy
+"My energy is very low after working continuously without breaks.",low_energy
+"I feel sleepy and have trouble concentrating on my studies.",low_energy
+"I find it hard to stay productive because I have little energy.",low_energy
+"I feel physically tired after spending most of my day sitting.",low_energy
+"I have difficulty getting started with tasks because I feel tired.",low_energy
+"I feel low on energy after a demanding day at university.",low_energy
+"My concentration decreases when I feel tired during the afternoon.",low_energy
+"I feel drained after working on my laptop for several hours.",low_energy
+"I have little energy left after a long day of office work.",low_energy
+"I feel tired and need a break before continuing my assignments.",low_energy
+"I struggle to maintain my usual activity because I feel low on energy.",low_energy
+"I feel mentally exhausted after a full day of studying.",low_energy
+"I have low energy and find it difficult to focus on simple tasks.",low_energy
+
+"I feel tired throughout the day",general_fatigue
+"I have been feeling exhausted after my daily activities",general_fatigue
+"I feel physically tired after a long working day",general_fatigue
+"I struggle to stay alert during the day",general_fatigue
+"I feel worn out after attending university classes",general_fatigue
+"I am feeling tired even after taking a short break",general_fatigue
+"I feel mentally and physically exhausted today",general_fatigue
+"I have been feeling unusually tired lately",general_fatigue
+"I feel drained after completing my daily tasks",general_fatigue
+"I struggle to maintain my energy throughout the day",general_fatigue
+"I feel exhausted after spending the whole day studying",general_fatigue
+"I feel tired even when I have not done much physical activity",general_fatigue
+"I am finding it difficult to stay focused because I feel tired",general_fatigue
+"I feel worn out after several hours of computer work",general_fatigue
+"I experience tiredness during most parts of the day",general_fatigue
+"I feel exhausted after a busy schedule",general_fatigue
+"I have difficulty staying attentive because I feel fatigued",general_fatigue
+"I feel physically and mentally worn out after work",general_fatigue
+"I feel tired from the moment I start my day",general_fatigue
+"I have been feeling fatigued during my daily routine",general_fatigue
+
+"I feel exhausted after completing a full day of work.",general_fatigue
+"I have been feeling tired throughout the day recently.",general_fatigue
+"I feel worn out even after completing simple daily activities.",general_fatigue
+"I experience tiredness after spending most of the day studying.",general_fatigue
+"I feel physically and mentally exhausted after a busy day.",general_fatigue
+"I have been feeling fatigued during my usual daily routine.",general_fatigue
+"I feel tired even when I have not done much physical activity.",general_fatigue
+"I struggle with tiredness throughout my working day.",general_fatigue
+"I feel exhausted after a long day of university activities.",general_fatigue
+"I have very little energy left after completing my daily responsibilities.",general_fatigue
+"I feel constantly tired while trying to manage my everyday tasks.",general_fatigue
+"I experience general tiredness after several busy days.",general_fatigue
+"I feel worn out after a demanding week of work and studying.",general_fatigue
+"I have difficulty feeling refreshed during my daily routine.",general_fatigue
+"I feel exhausted by the end of most days.",general_fatigue
+"I experience ongoing tiredness during my usual activities.",general_fatigue
+"I feel drained after balancing work and university responsibilities.",general_fatigue
+"I have been feeling unusually tired during the past few days.",general_fatigue
+"I feel exhausted after completing ordinary household and study tasks.",general_fatigue
+"I struggle with general fatigue during the afternoon and evening.",general_fatigue
+"I feel tired for most of the day, even when I take short breaks.",general_fatigue
+"I have been lacking energy during my regular daily activities.",general_fatigue
+"I feel mentally and physically worn out after a busy schedule.",general_fatigue
+"I experience fatigue after managing several tasks throughout the day.",general_fatigue
+"I feel tired and exhausted after a long period of daily responsibilities.",general_fatigue
+"I have been feeling run down after several demanding workdays.",general_fatigue
+"I feel fatigued even after finishing my usual morning activities.",general_fatigue
+"I struggle with tiredness while carrying out my everyday routine.",general_fatigue
+"I feel exhausted after spending the day studying and working.",general_fatigue
+"I experience general tiredness that makes my daily routine difficult.",general_fatigue
