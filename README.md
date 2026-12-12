@@ -86,11 +86,9 @@ The current model uses a supervised Machine Learning approach. The development p
 5. Evaluating the model using a train-test split.
 6. Saving the trained model using Joblib.
 7. Integrating the model with the FastAPI backend.
-   
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/454c8bc5-1aa0-42f8-9e42-28c7e9c7c987" />
 
 ## System Architecture
-
 | Step | Stage | Component | Action |
 | :--- | :--- | :--- | :--- |
 | **1** | **User Input** | React Frontend | User enters a wellness description |
