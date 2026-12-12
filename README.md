@@ -86,7 +86,7 @@ The current model uses a supervised Machine Learning approach. The development p
 5. Evaluating the model using a train-test split.
 6. Saving the trained model using Joblib.
 7. Integrating the model with the FastAPI backend.
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/454c8bc5-1aa0-42f8-9e42-28c7e9c7c987" />
+<img width="798" height="194" alt="image" src="https://github.com/user-attachments/assets/ce9cc288-bf34-4436-8b39-2b0cbdbd9844" />
 
 ## System Architecture
 | Step | Stage | Component | Action |
