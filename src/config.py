@@ -112,3 +112,23 @@ AGGREGATION_QUALITY_COLUMNS = [
     "questionnaire_record_count",
     "conflicting_activity_minutes"
 ]
+
+INTEGER_FEATURES = [
+    "daily_steps",
+    "sedentary_minutes",
+    "lightly_active_minutes",
+    "moderately_active_minutes",
+    "very_active_minutes",
+    "recorded_activity_minutes",
+    "step_record_count"
+]
+
+SCORE_FEATURES = [
+    "sleep_score",
+    "stress_score",
+    "anxiety_score"
+]
+
+DATA_QUALITY_REPORT_FILE = (
+    REPORTS_DIR / "data_quality_summary.json"
+)
