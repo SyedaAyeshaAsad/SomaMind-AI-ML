@@ -132,3 +132,6 @@ SCORE_FEATURES = [
 DATA_QUALITY_REPORT_FILE = (
     REPORTS_DIR / "data_quality_summary.json"
 )
+
+PARTICIPANT_SPLIT_FILE = PROCESSED_DATA_DIR / "participant_split.json"
+CV_N_SPLITS = 5
