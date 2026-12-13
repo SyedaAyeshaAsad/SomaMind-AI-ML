@@ -80,3 +80,35 @@ DATASET_FILES = {
 }
 
 KEY_COLUMNS = ["participant_id", "date"]
+
+ACTIVITY_COLUMN_MAPPING = {
+    "SEDENTARY": "sedentary_minutes",
+    "LIGHTLY_ACTIVE": "lightly_active_minutes",
+    "MODERATELY_ACTIVE": "moderately_active_minutes",
+    "VERY_ACTIVE": "very_active_minutes"
+}
+
+FINAL_DATASET_COLUMNS = [
+    "participant_id",
+    "date",
+    "daily_steps",
+    "sleep_score",
+    "deep_sleep_minutes",
+    "stress_score",
+    "anxiety_score",
+    "sedentary_minutes",
+    "lightly_active_minutes",
+    "moderately_active_minutes",
+    "very_active_minutes",
+    "active_ratio",
+    "recorded_activity_minutes",
+    "activity_coverage_ratio",
+    "step_record_count",
+    "step_recording_span_hours"
+]
+
+AGGREGATION_QUALITY_COLUMNS = [
+    "sleep_record_count",
+    "questionnaire_record_count",
+    "conflicting_activity_minutes"
+]
