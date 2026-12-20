@@ -1,0 +1,10 @@
+# Python virtual environments
+.venv/
+.venv-py314-backup/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
