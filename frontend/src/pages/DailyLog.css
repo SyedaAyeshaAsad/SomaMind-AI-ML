@@ -33,3 +33,6 @@
 .sm2-log-confirm {margin-top:15px;padding:14px;border:1px solid #e8c1be;border-radius:10px}
 .sm2-log-confirm p {color:#8b3331;margin-bottom:10px}
 @media(max-width:850px){.sm2-log-layout {grid-template-columns:1fr}}
+.sm2-log-row-actions button {min-width:44px}
+.sm2-log-primary {flex:1}
+@media(max-width:500px){.sm2-log-table-scroll {overflow:auto}.sm2-log table {min-width:480px}}

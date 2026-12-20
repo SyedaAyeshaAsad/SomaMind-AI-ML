@@ -32,3 +32,9 @@
 .sm2-analysis-feature dd{font-size:20px}
 .sm2-analysis-feature p{font-size:12px}
 @media(max-width:850px){.sm2-analysis-layout,.sm2-analysis-pop-grid,.sm2-analysis-features{grid-template-columns:1fr}}
+.sm2-analysis-feature dd small{font-size:12px;color:var(--sm2-muted);font-weight:400}
+.sm2-analysis-feature .sm2-analysis-status{margin:0;line-height:1.4}
+.sm2-analysis-readiness .sm2-technical{margin-top:8px}
+.sm2-analysis-readiness .sm2-technical summary{font-size:12px}
+.sm2-analysis-personal-head{align-items:flex-start}
+.sm2-analysis-numbers dd{font-size:18px}

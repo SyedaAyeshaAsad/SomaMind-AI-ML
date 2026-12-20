@@ -17,6 +17,6 @@ export default function AppShell({ activePage, children }) {
       </nav>
     </header>
     <main className="sm2-main" id="sm2-main" tabIndex={-1}>{children}</main>
-    <footer className="sm2-footer">Academic prototype · Exploratory wellness insights, not medical advice.</footer>
+    <footer className="sm2-footer">Wellness insights are descriptive, not a medical assessment. Academic prototype.</footer>
   </div>
 }

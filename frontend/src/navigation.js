@@ -1,8 +1,8 @@
 export const PAGES = Object.freeze([
-  { id: 'overview', label: 'Personal Overview' },
-  { id: 'patterns', label: 'Discover Patterns' },
+  { id: 'overview', label: 'My Wellness' },
+  { id: 'patterns', label: 'Wellness Patterns' },
   { id: 'daily-log', label: 'Daily Log' },
-  { id: 'unusual-day', label: 'Unusual Day Check' },
+  { id: 'unusual-day', label: 'Daily Insights' },
 ])
 
 export function pageFromHash(hash) {

@@ -45,6 +45,6 @@ export function parseEntry(form,today=localToday()) {
 export function mutationError(error) {
   if(error.status===409) return 'That date already has a measurement. Edit the existing entry or choose another date.'
   if(error.status===404) return 'This entry no longer exists. Reload the log to see the current records.'
-  if(error.status===422) return 'The API rejected the measurement. Check the date and values.'
+  if(error.status===422) return 'Check the date and measurement values and try again.'
   return 'The request could not be confirmed. Reload the log before trying again to check whether the change was saved.'
 }

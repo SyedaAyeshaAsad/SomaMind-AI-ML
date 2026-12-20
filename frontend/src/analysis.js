@@ -22,7 +22,7 @@ export function validateAnalysis(data,request) {
   return data
 }
 export function analysisError(error){
-  if(error.status===503)return 'Analysis unavailable. Verify the frozen model artifacts and approved runtime using the backend instructions. No substitute result is shown.'
+  if(error.status===503)return 'Day check unavailable. Please try again after the application is ready. No substitute result is shown.'
   if(error.status===422)return 'Check the date and all three measurements.'
-  return 'Analysis could not be completed. Check the API connection and try again. No measurement was saved.'
+  return 'Analysis could not be completed. Check your connection and try again. No measurement was saved.'
 }

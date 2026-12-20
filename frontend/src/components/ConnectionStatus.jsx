@@ -12,7 +12,7 @@ export default function ConnectionStatus() {
       .catch(() => { if (!controller.signal.aborted) setResult({ status: 'offline', attempt }) })
     return () => controller.abort()
   }, [attempt])
-  const labels = { checking: 'Checking API…', online: 'API connected', offline: 'API unavailable' }
+  const labels = { checking: 'Connecting…', online: 'Connected', offline: 'Connection unavailable' }
   return <div className="sm2-connection">
     <span className={`sm2-status sm2-status--${status}`} role="status"><span aria-hidden="true" className="sm2-status-dot" />{labels[status]}</span>
     {status === 'offline' && <button className="sm2-retry" onClick={() => setAttempt(n => n + 1)}>Retry</button>}

@@ -2,16 +2,16 @@ import { useEffect, useState } from 'react'
 import { getPatterns } from '../services/api.js'
 import { CLUSTER_COLORS, PATTERN_METRICS, patternScale, patternValue } from '../patterns.js'
 import { METRICS, metricNumber } from '../overview.js'
+import { patternCopy } from '../wellnessCopy.js'
 import { pageHref } from '../navigation.js'
 import './DiscoverPatterns.css'
 
 function ProfileCard({profile}) {
-  const color=CLUSTER_COLORS[profile.cluster]
+  const color=CLUSTER_COLORS[profile.cluster], copy=patternCopy(profile.cluster,profile.label)
   return <article className="sm2-card sm2-pattern-profile" style={{'--cluster-color':color}}>
-    <div className="sm2-pattern-profile-top"><span className="sm2-cluster-tag"><span/>Cluster {profile.cluster}</span><strong>{metricNumber(profile.share*100,1)}%</strong></div>
-    <h2>{profile.label}</h2>
-    <p>{profile.observations} days · {profile.participants} participants represented</p>
-    <dl>{METRICS.map(m=><div key={m.key}><dt>{m.label}</dt><dd>{metricNumber(profile[m.key],m.digits)} <small>{m.key==='daily_steps'?'steps':'/ 100'}</small></dd></div>)}</dl>
+    <div className="sm2-pattern-profile-top"><span className="sm2-cluster-tag"><span/>Share of study days</span><strong>{metricNumber(profile.share*100,1)}%</strong></div>
+    <h2>{copy.title}</h2><p>{copy.description}</p>
+    <dl>{METRICS.map(m=><div key={m.key}><dt>Avg. {m.label.toLowerCase()}</dt><dd>{metricNumber(profile[m.key],m.digits)} <small>{m.key==='daily_steps'?'steps':'/ 100'}</small></dd></div>)}</dl>
   </article>
 }
 
@@ -20,14 +20,14 @@ function Comparison({profiles}) {
   const selected=PATTERN_METRICS.find(m=>m.key===metric)
   const scale=patternScale(profiles,metric)
   return <section className="sm2-card sm2-pattern-comparison">
-    <div className="sm2-pattern-section-head"><div><h2>Compare patterns</h2><p>{metric==='share'?'Share of the 782 development days in each cluster.':'Mean measurement for days assigned to each cluster.'}</p></div>
-      <label className="sm2-pattern-select">Compare by<select value={metric} onChange={e=>setMetric(e.target.value)}>{PATTERN_METRICS.map(m=><option key={m.key} value={m.key}>{m.label}</option>)}</select></label>
+    <div className="sm2-pattern-section-head"><div><h2>Compare patterns</h2><p>{metric==='share'?'How often each pattern appeared in the study records.':'Average measurement for the days in each pattern.'}</p></div>
+      <label className="sm2-pattern-select">Compare by<select value={metric} onChange={e=>setMetric(e.target.value)}>{PATTERN_METRICS.map(m=><option key={m.key} value={m.key}>{m.key==='share'?'Share of days':m.label}</option>)}</select></label>
     </div>
     <div className="sm2-pattern-bars" aria-label={selected.label}>
       {profiles.map(p=>{
         const value=patternValue(p,metric)
         return <div key={p.cluster} className="sm2-pattern-bar-row">
-          <span className="sm2-pattern-bar-label"><span style={{background:CLUSTER_COLORS[p.cluster]}}/>Cluster {p.cluster}</span>
+          <span className="sm2-pattern-bar-label"><span style={{background:CLUSTER_COLORS[p.cluster]}}/>{patternCopy(p.cluster,p.label).short}</span>
           <div className="sm2-pattern-track" aria-hidden="true"><div style={{width:`${value/scale*100}%`,background:CLUSTER_COLORS[p.cluster]}}/></div>
           <strong>{metricNumber(value,selected.digits)}{metric==='share'?'%':metric==='daily_steps'?'':' / 100'}</strong>
         </div>
@@ -49,18 +49,17 @@ export default function DiscoverPatterns() {
   },[attempt])
   const data=active?.data
   return <div className="sm2-patterns">
-    <header className="sm2-pattern-header"><h1>Discover Patterns</h1><p>Explore recurring combinations of activity, sleep and self-reported stress in the development dataset.</p></header>
-    {!active&&<section className="sm2-card" role="status">Loading development patterns…</section>}
-    {active?.error&&<section className="sm2-card" role="alert"><h2>Patterns unavailable</h2><p>The frozen development profiles could not be retrieved. No substitute data are shown.</p><button className="sm2-retry" onClick={()=>setAttempt(a=>a+1)}>Retry patterns</button></section>}
+    <header className="sm2-pattern-header"><h1>Wellness Patterns</h1><p>Explore common combinations of steps, sleep and stress in a wellness study.</p></header>
+    {!active&&<section className="sm2-card" role="status">Loading wellness patterns…</section>}
+    {active?.error&&<section className="sm2-card" role="alert"><h2>Patterns unavailable</h2><p>We couldn't load the study patterns. Please try again.</p><button className="sm2-retry" onClick={()=>setAttempt(a=>a+1)}>Try again</button></section>}
     {data&&<>
-      <section className="sm2-pattern-overview">
-        <div><span>Method</span><strong>K-Means</strong></div><div><span>Patterns</span><strong>{data.n_clusters}</strong></div><div><span>Development days</span><strong>{data.observations}</strong></div><div><span>Participants</span><strong>{data.participants}</strong></div>
-      </section>
-      <p className="sm2-pattern-notice"><strong>Research reference</strong> · Frozen development-set aggregates, not personal measurements or held-out results.</p>
-      <section className="sm2-pattern-grid" aria-label="Four development pattern profiles">{data.profiles.map(p=><ProfileCard key={p.cluster} profile={p}/>)}</section>
+      <p className="sm2-pattern-notice"><strong>About these patterns:</strong> Based on {data.observations} recorded days from {data.participants} people in the study. These are not your personal records, health ratings or goals.</p>
+      <section className="sm2-pattern-grid" aria-label="Four wellness patterns">{data.profiles.map(p=><ProfileCard key={p.cluster} profile={p}/>)}</section>
       <Comparison profiles={data.profiles}/>
-      <section className="sm2-card sm2-pattern-explanation"><h2>How to interpret these patterns</h2><p>Each cluster summarizes similar daily observations using three standardized features. The displayed values are means in the original measurement units, and the percentages refer to recorded days, not people. A participant can contribute days to several clusters. Labels describe relative patterns within this dataset; they are not health ratings, diagnoses or fixed personality types.</p><p>Personal history and unusual-day detection are separate analyses.</p><a className="sm2-button" href={pageHref('unusual-day')}>Unusual Day Check</a></section>
-      <details className="sm2-card sm2-pattern-provenance"><summary>Reference data and provenance</summary><p>Model A · 3 features · 4 clusters. Cluster IDs and labels are preserved from the frozen training metadata. This page reads an aggregate snapshot only; no model is loaded, fitted or used to assign a new day.</p><p>Source metadata SHA-256: <code>{data.metadata_sha256}</code></p></details>
+      <section className="sm2-card sm2-pattern-explanation"><h2>What pattern does your day resemble?</h2><p>A person's daily routine can change from day to day. The patterns describe the study records rather than fixed types of people.</p><a className="sm2-button" href={pageHref('unusual-day')}>Check a day</a></section>
+      <details className="sm2-card sm2-pattern-provenance sm2-technical"><summary>View technical details</summary><p>K-Means · Model A · 3 standardized features · 4 clusters. Original frozen development-set aggregates (782 days, 25 participants). Percentages refer to days, not people. Means in original measurement units. No model is fitted or used to assign a new day on this page.</p>
+        <div className="sm2-table-scroll"><table><thead><tr><th scope="col">Cluster ID</th><th scope="col">Original label</th><th scope="col">Days</th><th scope="col">Participants</th></tr></thead><tbody>{data.profiles.map(p=><tr key={p.cluster}><td>{p.cluster}</td><td>{p.label}</td><td>{p.observations}</td><td>{p.participants}</td></tr>)}</tbody></table></div>
+        <p>Source metadata SHA-256: <code>{data.metadata_sha256}</code></p></details>
     </>}
   </div>
 }

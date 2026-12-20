@@ -42,7 +42,7 @@ export default function DailyLog() {
     try{
       if(original) await updateDailyEntry(original,entry)
       else await createDailyEntry(entry)
-      setSuccess(original?'Measurement updated.':'Measurement saved.')
+      setSuccess(original?'Day updated.':'Day saved.')
       resetForm();setAttempt(a=>a+1)
     }catch(e){setError(mutationError(e))}
     finally{setBusy(false)}
@@ -53,18 +53,18 @@ export default function DailyLog() {
     try{
       await deleteDailyEntry(deleteTarget)
       if(original===deleteTarget)resetForm()
-      setDeleteTarget(null);setSuccess('Measurement deleted.');setAttempt(a=>a+1)
+      setDeleteTarget(null);setSuccess('Day deleted.');setAttempt(a=>a+1)
     }catch(e){setError(mutationError(e));setDeleteTarget(null)}
     finally{setBusy(false)}
   }
   const field=(key,label,settings)=><label className="sm2-log-field">{label}<input required value={form[key]} onChange={event=>setForm(f=>({...f,[key]:event.target.value}))} {...settings}/></label>
   return <div className="sm2-log">
-    <header className="sm2-log-header"><div><h1>Daily Log</h1><p>Record one day's activity, sleep and self-reported stress.</p></div><a className="sm2-log-overview" href={pageHref('overview')}>View Personal Overview</a></header>
-    <p className="sm2-log-notice"><strong>Local storage</strong> · Measurements stay in your local database. Sample history and study participant data are separate.</p>
+    <header className="sm2-log-header"><div><h1>Daily Log</h1><p>Record one day's activity, sleep and self-reported stress.</p></div><a className="sm2-log-overview" href={pageHref('overview')}>View My Wellness</a></header>
+    <p className="sm2-log-notice"><strong>Local storage</strong> · Your records are saved on this computer, separately from sample data.</p>
     <div className="sm2-log-layout">
       <section className="sm2-card sm2-log-entry" ref={formRef}>
-        <h2>{original?'Edit measurement':'Add measurement'}</h2>
-        <p>All three measurements are required. Choose today or a past date.</p>
+        <h2>{original?'Edit your day':'Add a day'}</h2>
+        <p>Enter your recorded steps, sleep score and stress score for today or an earlier date.</p>
         <form onSubmit={submit}>
           <fieldset disabled={busy||!rows}>
             {field('date','Date',{type:'date',min:MIN_LOG_DATE,max:localToday()})}
@@ -72,7 +72,7 @@ export default function DailyLog() {
             {field('sleep_score','Sleep score (0–100)',{type:'number',min:0,max:100,step:'any',placeholder:'e.g. 75'})}
             {field('stress_score','Stress score (0–100)',{type:'number',min:0,max:100,step:'any',placeholder:'e.g. 30'})}
             <div className="sm2-log-actions">
-              <button type="submit" className="sm2-log-primary">{busy?'Working…':original?'Save changes':'Save measurement'}</button>
+              <button type="submit" className="sm2-log-primary">{busy?'Working…':original?'Save changes':'Save day'}</button>
               {original&&<button type="button" className="sm2-log-secondary" onClick={()=>{resetForm();setSuccess('')}}>Cancel edit</button>}
             </div>
           </fieldset>
@@ -83,16 +83,16 @@ export default function DailyLog() {
       <section className="sm2-card sm2-log-history">
         <div className="sm2-log-history-head"><div><h2>Recorded days {rows&&<span>({rows.length})</span>}</h2><p>Latest first. Edit or remove an existing date.</p></div><button className="sm2-log-secondary" onClick={refresh} disabled={busy}>Reload</button></div>
         {!active&&<p role="status">Loading daily log…</p>}
-        {active?.error&&<p role="alert" className="sm2-log-error">Daily log unavailable. Check the local API and reload.</p>}
-        {rows?.length===0&&<div className="sm2-log-empty"><h3>No daily records yet</h3><p>Save your first measurement to build your personal history.</p></div>}
-        {rows?.length>0&&<div className="sm2-log-table-scroll"><table><thead><tr><th>Date</th><th>Steps</th><th>Sleep</th><th>Stress</th><th>Actions</th></tr></thead><tbody>
+        {active?.error&&<p role="alert" className="sm2-log-error">Daily log unavailable. Check your connection and reload.</p>}
+        {rows?.length===0&&<div className="sm2-log-empty"><h3>No daily records yet</h3><p>Save your first day to build your personal history.</p></div>}
+        {rows?.length>0&&<div className="sm2-log-table-scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Steps</th><th scope="col">Sleep / 100</th><th scope="col">Stress / 100</th><th>Actions</th></tr></thead><tbody>
           {[...rows].reverse().map(row=><tr key={row.date}>
           <td>{dateLabel(row.date,true)}</td><td>{metricNumber(row.daily_steps)}</td><td>{metricNumber(row.sleep_score,1)}</td><td>{metricNumber(row.stress_score,1)}</td>
           <td><div className="sm2-log-row-actions"><button disabled={busy} className="sm2-log-edit" onClick={()=>edit(row)} aria-label={`Edit ${row.date}`}>Edit</button><button disabled={busy} className="sm2-log-delete" onClick={()=>{setDeleteTarget(row.date);setError('');setSuccess('')}} aria-label={`Delete ${row.date}`}>Delete</button></div></td>
           </tr>)}
         </tbody></table></div>}
-        {deleteTarget&&<section className="sm2-log-confirm" aria-label="Confirm deletion"><h3>Delete {dateLabel(deleteTarget,true)}?</h3><p>This permanently removes the measurement from your daily log.</p><div className="sm2-log-actions"><button type="button" className="sm2-log-danger" disabled={busy} onClick={remove}>Confirm delete</button><button type="button" className="sm2-log-secondary" disabled={busy} onClick={()=>setDeleteTarget(null)}>Cancel</button></div></section>}
-        <p className="sm2-log-history-note">Scores use a 0–100 scale. In Personal Overview, select “My daily log” to see your recorded trends.</p>
+        {deleteTarget&&<section className="sm2-log-confirm" aria-label="Confirm deletion"><h3>Delete {dateLabel(deleteTarget,true)}?</h3><p>This removes the record from your daily log.</p><div className="sm2-log-actions"><button type="button" className="sm2-log-danger" disabled={busy} onClick={remove}>Confirm delete</button><button type="button" className="sm2-log-secondary" disabled={busy} onClick={()=>setDeleteTarget(null)}>Cancel</button></div></section>}
+        <p className="sm2-log-history-note">Scores use a 0–100 scale. See your trends in My Wellness.</p>
       </section>
     </div>
   </div>

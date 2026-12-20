@@ -35,3 +35,6 @@
 .sm2-pattern-provenance p {margin-top:10px;overflow-wrap:anywhere}
 .sm2-patterns .sm2-retry {margin-top:12px}
 @media(max-width:700px){.sm2-pattern-grid {grid-template-columns:1fr}.sm2-pattern-overview {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}.sm2-pattern-overview div:nth-child(3){border-left:0}.sm2-pattern-profile {padding:17px}.sm2-pattern-profile dd {font-size:18px}.sm2-pattern-bar-row {grid-template-columns:75px minmax(0,1fr) 72px;gap:6px;font-size:12px}.sm2-pattern-axis {margin-left:81px;margin-right:78px}.sm2-pattern-select {width:100%}}
+.sm2-pattern-bar-row {grid-template-columns:180px minmax(0,1fr) 92px}
+.sm2-pattern-axis {margin-left:190px}
+@media(max-width:700px){.sm2-pattern-bar-row{grid-template-columns:minmax(0,1fr) auto;gap:6px}.sm2-pattern-bar-label{grid-column:1;grid-row:1}.sm2-pattern-bar-row strong{grid-column:2;grid-row:1}.sm2-pattern-track{grid-column:1/-1;grid-row:2}.sm2-pattern-axis{margin:3px 0 0}.sm2-pattern-profile dd small{display:block}}
