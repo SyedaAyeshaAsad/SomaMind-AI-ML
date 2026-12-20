@@ -1,0 +1,19 @@
+{
+    "minimum_activity_minutes": 480,
+    "initial_observations": 1376,
+    "coverage_qualified_observations": 1198,
+    "excluded_low_coverage": 178,
+    "excluded_ambiguous_measurements": 148,
+    "final_observations": 1050,
+    "total_excluded": 326,
+    "represented_participants": 32,
+    "retention_percent": 76.31,
+    "final_columns": 16,
+    "missing_values": 0,
+    "duplicate_daily_keys": 0,
+    "first_date": "2025-02-18",
+    "last_date": "2025-06-29",
+    "minimum_personal_history_days": 14,
+    "participants_with_sufficient_history": 25,
+    "participants_with_additional_test_day": 24
+}

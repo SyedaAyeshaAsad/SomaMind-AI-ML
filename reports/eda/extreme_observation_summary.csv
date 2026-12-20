@@ -1,0 +1,7 @@
+,feature,lower_fence,upper_fence,flagged_days
+0,daily_steps,-4595.0,23409.0,8
+1,sleep_score,52.0,100.0,10
+2,stress_score,-36.5,103.5,0
+3,anxiety_score,-44.5,111.5,0
+4,deep_sleep_minutes,0.5,148.5,2
+5,active_ratio,0.09327445319701447,0.6635164913336089,6

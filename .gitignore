@@ -23,16 +23,12 @@ htmlcov/
 # Raw and generated datasets
 data/raw/*
 data/interim/*
-data/processed/*
 
 # Preserve directory placeholders
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
 
-# Generated ML models
-*.joblib
-*.pkl
 
 # Local databases
 *.db
@@ -46,6 +42,3 @@ data/processed/*
 # Operating system files
 .DS_Store
 Thumbs.db
-
-reports
-models

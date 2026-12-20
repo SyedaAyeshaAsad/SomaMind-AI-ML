@@ -1,0 +1,8 @@
+{
+  "primary_feature_set": "A",
+  "contamination": 0.05,
+  "random_state": 42,
+  "n_estimators": 200,
+  "max_samples": 256,
+  "selection_basis": "predefined operational starting point; no anomaly ground truth"
+}

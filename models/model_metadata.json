@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-13T20:22:50.559158+00:00",
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "feature_set": "A",
+  "feature_columns": [
+    "daily_steps",
+    "sleep_score",
+    "stress_score"
+  ],
+  "training": {
+    "partition": "development_only",
+    "observations": 782,
+    "participants": 25,
+    "held_out_observations": 268,
+    "held_out_participants": 7,
+    "held_out_scored": false,
+    "dataset_sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+    "split_sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3"
+  },
+  "source_sha256": {
+    "clustering_selection": "26a61dd8d8ea1fb798556db606a3992fa6fc1653ca24942e9aa5f0e5a52dda05",
+    "clustering_candidates": "d230af5767530659aee3472f685e76398de90d3f85282e6565747ed7de5650a6",
+    "fold_manifest": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+    "anomaly_selection": "61e4a15a48ba768d0697bbe6d6fbf1668f89b48e8e7ab7a417c97e2f9259a75d",
+    "personal_selection": "c05f3b01d65742c4a0ca40fd610fdd33f6c516ef53a52611bef1b3caf5e31a31"
+  },
+  "clustering": {
+    "n_clusters": 4,
+    "random_state": 42,
+    "n_init": 20,
+    "max_iter": 300,
+    "algorithm": "lloyd",
+    "label_rule": "absolute standardized centroid >= 0.5; descriptive only",
+    "profiles": [
+      {
+        "cluster": 0,
+        "observations": 177,
+        "share": 0.22634271099744246,
+        "participants": 21,
+        "daily_steps": 9873.677966101695,
+        "sleep_score": 76.22598870056497,
+        "stress_score": 72.36158192090396,
+        "anxiety_score": 62.11864406779661,
+        "deep_sleep_minutes": 74.86440677966101,
+        "active_ratio": 0.38342095926951364,
+        "label": "Higher stress days"
+      },
+      {
+        "cluster": 1,
+        "observations": 252,
+        "share": 0.32225063938618925,
+        "participants": 23,
+        "daily_steps": 5731.861111111111,
+        "sleep_score": 80.81349206349206,
+        "stress_score": 26.23015873015873,
+        "anxiety_score": 26.404761904761905,
+        "deep_sleep_minutes": 87.32539682539682,
+        "active_ratio": 0.32347154984856946,
+        "label": "Lower activity, higher sleep score days"
+      },
+      {
+        "cluster": 2,
+        "observations": 169,
+        "share": 0.21611253196930946,
+        "participants": 21,
+        "daily_steps": 9132.60946745562,
+        "sleep_score": 63.84023668639053,
+        "stress_score": 27.183431952662723,
+        "anxiety_score": 33.142011834319526,
+        "deep_sleep_minutes": 60.49704142011834,
+        "active_ratio": 0.35901116063085964,
+        "label": "Lower sleep score days"
+      },
+      {
+        "cluster": 3,
+        "observations": 184,
+        "share": 0.23529411764705882,
+        "participants": 17,
+        "daily_steps": 15486.217391304348,
+        "sleep_score": 77.1304347826087,
+        "stress_score": 20.67391304347826,
+        "anxiety_score": 26.472826086956523,
+        "deep_sleep_minutes": 70.79891304347827,
+        "active_ratio": 0.47360229277168664,
+        "label": "Higher activity, lower stress days"
+      }
+    ],
+    "original_centroids": [
+      [
+        9873.677966101695,
+        76.22598870056497,
+        72.36158192090394
+      ],
+      [
+        5731.861111111111,
+        80.81349206349206,
+        26.23015873015873
+      ],
+      [
+        9132.60946745562,
+        63.84023668639054,
+        27.183431952662723
+      ],
+      [
+        15486.217391304348,
+        77.13043478260869,
+        20.673913043478258
+      ]
+    ]
+  },
+  "anomaly": {
+    "contamination": 0.05,
+    "random_state": 42,
+    "n_estimators": 200,
+    "max_samples": 256,
+    "threshold": 0.5785098123711094,
+    "score_direction": "higher means more unusual; not probability",
+    "development_flags": 40,
+    "provisional": true
+  },
+  "personal_baseline": {
+    "config": {
+      "min_history": 14,
+      "max_history": 30,
+      "lookback_days": 60,
+      "threshold": 3.5
+    },
+    "features": [
+      "daily_steps",
+      "sleep_score",
+      "stress_score"
+    ],
+    "scale": 1.4826,
+    "zero_mad_policy": "equal: score 0, not flagged; changed: undefined, flag unavailable",
+    "provisional": true
+  },
+  "artifacts": {
+    "clustering": {
+      "filename": "clustering_pipeline.joblib",
+      "sha256": "d3364870606254544fa6bcdb3b3a80f65b08e00fefe7e71bc6d5ee1e625acd36"
+    },
+    "anomaly": {
+      "filename": "anomaly_pipeline.joblib",
+      "sha256": "ffb53e1a447019c092cdcf750925fff374796269bf50dea4b942413bd594ac59"
+    }
+  },
+  "round_trip": {
+    "development_rows": 782,
+    "cluster_labels_equal": true,
+    "anomaly_flags_equal": true,
+    "max_score_difference": 0.0,
+    "max_decision_difference": 0.0
+  }
+}

@@ -1,0 +1,6 @@
+min_history,max_history,lookback_days,threshold,total_days,history_ready_days,history_ready_participants,fully_assessed_days,decided_days,flagged_days,flag_rate_decided,indeterminate_ready_days
+7,30,60,3.5,782,605,22,594,595,60,0.10084033613445378,10
+14,30,60,3.5,782,427,17,422,422,37,0.08767772511848342,5
+30,30,60,3.5,782,175,9,175,175,19,0.10857142857142857,0
+14,30,30,3.5,782,324,13,321,321,37,0.11526479750778816,3
+14,30,90,3.5,782,459,19,454,454,39,0.08590308370044053,5

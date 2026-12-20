@@ -1,0 +1,38 @@
+{
+  "training": {
+    "partition": "development_only",
+    "observations": 782,
+    "participants": 25,
+    "held_out_observations": 268,
+    "held_out_participants": 7,
+    "held_out_scored": false,
+    "dataset_sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+    "split_sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3"
+  },
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "round_trip": {
+    "development_rows": 782,
+    "cluster_labels_equal": true,
+    "anomaly_flags_equal": true,
+    "max_score_difference": 0.0,
+    "max_decision_difference": 0.0
+  },
+  "cluster_counts": [
+    177,
+    252,
+    169,
+    184
+  ],
+  "anomaly_threshold": 0.5785098123711094,
+  "anomaly_flags": 40,
+  "repeat_load_equal": true,
+  "fictional_inference_passed": true,
+  "held_out_scored": false
+}
