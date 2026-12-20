@@ -1,0 +1,40 @@
+{
+  "task": "4.1",
+  "partition": "development_only",
+  "held_out_scored": false,
+  "development_rows": 782,
+  "development_participants": 25,
+  "dataset_sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+  "split_sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3",
+  "fold_manifest_sha256": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+  "clustering_artifact_sha256": "d3364870606254544fa6bcdb3b3a80f65b08e00fefe7e71bc6d5ee1e625acd36",
+  "configurations": {
+    "A": 4,
+    "B": 2,
+    "C": 2
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_init": 20,
+  "coverage_thresholds": [
+    480,
+    600,
+    720
+  ],
+  "runtime_versions": {
+    "python": "3.14.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "primary_reference": "verified persisted Task 3.5 model",
+  "validation": "exact participant-disjoint folds, training-only scaler and estimator",
+  "reference_comparisons": "descriptive: reference and anchor include development training/validation rows",
+  "decision": "retain frozen selection pending development-only Tasks 4.2 and 4.3; no held-out tuning",
+  "exports": "aggregate only; participant crosstab remains in memory"
+}

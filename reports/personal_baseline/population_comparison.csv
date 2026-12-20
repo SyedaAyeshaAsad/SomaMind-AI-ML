@@ -1,0 +1,7 @@
+category,days
+Both flagged,11
+Personal only,26
+Population only,20
+Neither flagged,365
+"Personal unavailable, population flagged",32
+"Personal unavailable, population unflagged",328

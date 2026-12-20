@@ -1,0 +1,29 @@
+{
+  "fictional": true,
+  "cold_start": {
+    "participant_id": "fictional_demo",
+    "date": "2026-01-20 00:00:00",
+    "cluster": 0,
+    "cluster_label": "Higher stress days",
+    "population_anomaly_score": 0.5154904368804843,
+    "population_decision_function": 0.06301937549062508,
+    "population_threshold": 0.5785098123711094,
+    "population_flag": false,
+    "personal_status": "insufficient_history",
+    "personal_flag": null,
+    "history_count": 0
+  },
+  "with_history": {
+    "participant_id": "fictional_demo",
+    "date": "2026-01-20 00:00:00",
+    "cluster": 0,
+    "cluster_label": "Higher stress days",
+    "population_anomaly_score": 0.5154904368804843,
+    "population_decision_function": 0.06301937549062508,
+    "population_threshold": 0.5785098123711094,
+    "population_flag": false,
+    "personal_status": "flagged",
+    "personal_flag": true,
+    "history_count": 14
+  }
+}

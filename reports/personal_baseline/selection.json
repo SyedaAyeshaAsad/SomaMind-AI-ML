@@ -1,0 +1,34 @@
+{
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "dataset_sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+  "split_sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3",
+  "fold_manifest_sha256": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+  "config": {
+    "min_history": 14,
+    "max_history": 30,
+    "lookback_days": 60,
+    "threshold": 3.5
+  },
+  "features": [
+    "daily_steps",
+    "sleep_score",
+    "stress_score"
+  ],
+  "scale": 1.4826,
+  "zero_mad_policy": "equal: score 0, not flagged; changed: undefined, flag unavailable",
+  "selection_basis": "predefined operational starting point; development sensitivity only",
+  "population_comparison": {
+    "primary_feature_set": "A",
+    "contamination": 0.05,
+    "random_state": 42,
+    "n_estimators": 200,
+    "max_samples": 256,
+    "selection_basis": "predefined operational starting point; no anomaly ground truth"
+  }
+}

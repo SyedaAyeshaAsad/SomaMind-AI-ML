@@ -1,0 +1,5 @@
+,daily_steps,daily_steps,sleep_score,sleep_score,stress_score,stress_score,recorded_activity_minutes,recorded_activity_minutes,step_record_count,step_record_count,step_recording_span_hours,step_recording_span_hours
+,mean,median,mean,median,mean,median,mean,median,mean,median,mean,median
+is_anomaly,,,,,,,,,,,,
+False,9390.380053908355,8829.0,75.7398921832884,77.0,34.39622641509434,29.0,760.3396226415094,762.0,266.6199460916442,261.0,21.65609089547769,23.008333333333333
+True,15432.075,17365.0,65.975,67.5,57.35,51.5,861.775,919.5,362.575,377.5,22.027083333333334,23.291666666666668

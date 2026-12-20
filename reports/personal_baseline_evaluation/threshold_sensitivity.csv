@@ -1,0 +1,4 @@
+min_history,max_history,lookback_days,threshold,audited_days,days,participants,insufficient,history_ready,indeterminate,fully_assessed,decided,flagged,unflagged,participants_decided,participants_flagged,availability,flag_rate,equal_person_flag_rate,shared_decided,gained_decisions,lost_decisions,added_flags,removed_flags,agreement,flag_jaccard
+14,30,60,3.0,782,782,25,355,427,5,422,422,51,371,17,14,0.5396419437340153,0.12085308056872038,0.09935576996686919,422,0,0,14,0,0.966824644549763,0.7254901960784313
+14,30,60,3.5,782,782,25,355,427,5,422,422,37,385,17,11,0.5396419437340153,0.08767772511848342,0.06849791768932253,422,0,0,0,0,1.0,1.0
+14,30,60,4.0,782,782,25,355,427,5,422,422,31,391,17,10,0.5396419437340153,0.07345971563981042,0.057819846138973306,422,0,0,0,6,0.985781990521327,0.8378378378378378

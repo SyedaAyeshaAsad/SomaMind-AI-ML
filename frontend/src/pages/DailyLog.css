@@ -1,0 +1,38 @@
+.sm2-log {display:flex;flex-direction:column;gap:18px}
+.sm2-log-header {display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sm2-log-header h1 {font-size:clamp(29px,4vw,36px);line-height:1.2;color:#244b3e;margin-bottom:7px}
+.sm2-log-header p {color:var(--sm2-muted);font-size:14px}
+.sm2-log .sm2-log-overview {color:#28664e;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.sm2-log-notice {background:var(--sm2-soft);color:#285640;font-size:13px;padding:10px 15px;border-radius:10px}
+.sm2-log-layout {display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.4fr);gap:16px;align-items:start}
+.sm2-log-entry,.sm2-log-history {min-width:0}
+.sm2-log-entry p,.sm2-log-history p {font-size:13px}
+.sm2-log fieldset {border:0;padding:0;margin:20px 0 0;min-width:0;display:grid;gap:15px}
+.sm2-log-field {display:flex;flex-direction:column;gap:5px;font-weight:600;color:var(--sm2-text);font-size:13px}
+.sm2-log-field input {font:inherit;font-weight:400;font-size:16px;color:var(--sm2-text);padding:10px 12px;width:100%;min-width:0;background:#fff;border:1px solid #d5e0da;border-radius:8px;min-height:44px}
+.sm2-log-actions {display:flex;flex-wrap:wrap;gap:8px}
+.sm2-log-primary,.sm2-log-secondary,.sm2-log-danger {border:1px solid var(--sm2-primary);background:var(--sm2-primary);color:white;border-radius:8px;padding:9px 13px;font-size:14px!important;font-weight:600}
+.sm2-log-secondary {background:white;color:#28664e;border-color:#d5e0da}
+.sm2-log-danger {background:#9e3b39;border-color:#9e3b39}
+.sm2-log button:disabled,.sm2-log fieldset:disabled {opacity:.55;cursor:not-allowed}
+.sm2-log-history-head {display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:17px}
+.sm2-log-history-head h2 span {font-weight:400;color:var(--sm2-muted);font-size:15px}
+.sm2-log-empty {background:#f5f7f6;border:1px dashed #d5e0da;border-radius:10px;padding:24px;text-align:center}
+.sm2-log-empty h3,.sm2-log-confirm h3 {margin:0 0 4px;font-size:16px}
+.sm2-log-table-scroll {overflow-x:auto}
+.sm2-log table {width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
+.sm2-log :is(th,td) {text-align:right;padding:10px 6px;border-bottom:1px solid var(--sm2-border)}
+.sm2-log th {font-size:12px;color:var(--sm2-muted);font-weight:600;background:#f5f7f6}
+.sm2-log :is(th,td):first-child {text-align:left}
+.sm2-log-row-actions {display:flex;gap:8px;justify-content:flex-end}
+.sm2-log-edit,.sm2-log-delete {font-size:12px!important;font-weight:600;color:#28664e;padding:4px 2px;background:none;border:0;text-decoration:underline;text-underline-offset:3px}
+.sm2-log-delete {color:#a44341}
+.sm2-log p.sm2-log-history-note {margin-top:16px;font-size:12px}
+.sm2-log .sm2-log-success,.sm2-log .sm2-log-error {margin-top:14px;padding:10px;border-radius:7px;background:#e4f2eb;color:#285640;font-size:13px}
+.sm2-log .sm2-log-error,.sm2-log-confirm {background:#fff0ee;color:#8b3331}
+.sm2-log-confirm {margin-top:15px;padding:14px;border:1px solid #e8c1be;border-radius:10px}
+.sm2-log-confirm p {color:#8b3331;margin-bottom:10px}
+@media(max-width:850px){.sm2-log-layout {grid-template-columns:1fr}}
+.sm2-log-row-actions button {min-width:44px}
+.sm2-log-primary {flex:1}
+@media(max-width:500px){.sm2-log-table-scroll {overflow:auto}.sm2-log table {min-width:480px}}
