@@ -8,7 +8,7 @@ export default function AppShell({ activePage, children }) {
       <div className="sm2-header-inner">
         <a className="sm2-brand" href={pageHref('overview')} aria-label="SomaMind home">
           <span className="sm2-brand-icon" aria-hidden="true">S</span>
-          <span><strong>SomaMind</strong><small>Personal wellness companion</small></span>
+          <span><strong>SomaMind-AI-ML</strong><small>Personal wellness companion</small></span>
         </a>
         <ConnectionStatus key={activePage==='wellness-coach'?'coach':'insights'} service={activePage==='wellness-coach'?'coach':'insights'} />
       </div>
