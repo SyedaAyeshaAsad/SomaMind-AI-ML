@@ -250,18 +250,8 @@ SomaMind is intended for local academic demonstrations and exploration of Machin
 - Personalized comparisons require sufficient earlier records. Fictional demonstration data are not personal history.
 - Local logs should not be committed to Git. The application is not designed for public or multi-user deployment.
 
-## Project Documentation
-
-- [Project 1 — Context-Aware Wellness Activity Recommendation](project1/README.md)
-- [Project 2 — Intelligent Wellness Pattern Discovery & Personalized Insights](docs/PROJECT2_README.md)
-- [Integration, setup and verification guide](README_INTEGRATION.md)
-- [Project 2 held-out evaluation](reports/final_evaluation/held_out/held_out_summary.md)
-- [Research dataset on Zenodo](https://doi.org/10.5281/zenodo.18706837)
-
 ## Authors
-
-**Syeda Ayesha Asad** — Intelligent Wellness Pattern Discovery & Personalized Insights (Project 2)
 
 **Rubi Kiran** — Context-Aware Wellness Activity Recommendation (Project 1)
 
-SomaMind was developed as a collaborative academic AI/ML project.
+**Syeda Ayesha Asad** — Intelligent Wellness Pattern Discovery & Personalized Insights (Project 2)
