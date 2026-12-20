@@ -1,0 +1,56 @@
+{
+  "algorithm": "K-Means",
+  "feature_columns": [
+    "daily_steps",
+    "sleep_score",
+    "stress_score"
+  ],
+  "feature_set": "A",
+  "metadata_sha256": "9f82fd5ad6bfee86446958c30c36b061a351ef56c3f56fa446d07b7fb1f573da",
+  "n_clusters": 4,
+  "observations": 782,
+  "participants": 25,
+  "profiles": [
+    {
+      "cluster": 0,
+      "daily_steps": 9873.677966101695,
+      "label": "Higher stress days",
+      "observations": 177,
+      "participants": 21,
+      "share": 0.22634271099744246,
+      "sleep_score": 76.22598870056497,
+      "stress_score": 72.36158192090396
+    },
+    {
+      "cluster": 1,
+      "daily_steps": 5731.861111111111,
+      "label": "Lower activity, higher sleep score days",
+      "observations": 252,
+      "participants": 23,
+      "share": 0.32225063938618925,
+      "sleep_score": 80.81349206349206,
+      "stress_score": 26.23015873015873
+    },
+    {
+      "cluster": 2,
+      "daily_steps": 9132.60946745562,
+      "label": "Lower sleep score days",
+      "observations": 169,
+      "participants": 21,
+      "share": 0.21611253196930946,
+      "sleep_score": 63.84023668639053,
+      "stress_score": 27.183431952662723
+    },
+    {
+      "cluster": 3,
+      "daily_steps": 15486.217391304348,
+      "label": "Higher activity, lower stress days",
+      "observations": 184,
+      "participants": 17,
+      "share": 0.23529411764705882,
+      "sleep_score": 77.1304347826087,
+      "stress_score": 20.67391304347826
+    }
+  ],
+  "source": "development_only"
+}

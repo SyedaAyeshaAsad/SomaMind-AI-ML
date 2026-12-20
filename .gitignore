@@ -42,3 +42,8 @@ data/interim/*
 # Operating system files
 .DS_Store
 Thumbs.db
+
+frontend/dist
+frontend/node_modules
+local_data
+verification
