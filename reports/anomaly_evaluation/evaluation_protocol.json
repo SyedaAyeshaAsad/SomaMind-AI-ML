@@ -1,0 +1,54 @@
+{
+  "task": "4.2",
+  "partition": "development_only",
+  "held_out_scored": false,
+  "development_days": 782,
+  "participants": 25,
+  "features": [
+    "daily_steps",
+    "sleep_score",
+    "stress_score"
+  ],
+  "seed": 42,
+  "trees": 200,
+  "max_samples": 256,
+  "primary_rate": 0.05,
+  "training_tail_fractions": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "shifts_in_feature_order": {
+    "moderate": [
+      3000,
+      -10,
+      20
+    ],
+    "large": [
+      6000,
+      -20,
+      40
+    ]
+  },
+  "scenarios": [
+    "more_steps",
+    "lower_sleep",
+    "higher_stress",
+    "joint"
+  ],
+  "excluded": "Score outside 0 to 100 after full requested change",
+  "comparator": "Maximum absolute z using training mean and population SD",
+  "coverage": "Validation subset only at 480, 600, 720 minutes. Same fitted models and cutoffs.",
+  "runtime": {
+    "python": "3.14.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "dataset_sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+  "split_sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3",
+  "fold_manifest_sha256": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+  "verification": "local training plan and split checked"
+}

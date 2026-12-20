@@ -1,0 +1,2 @@
+total_days,paired_days,unavailable_days,both_unflagged,personal_only,population_only,both_flagged,agreement,flag_jaccard,unavailable_population_flags,unavailable_population_flag_rate
+268,187,81,158,14,12,3,0.8609625668449198,0.10344827586206896,3,0.037037037037037035

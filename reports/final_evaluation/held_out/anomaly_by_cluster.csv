@@ -1,0 +1,5 @@
+cluster,label,days,flags,flag_rate,mean_score
+0,Higher stress days,65,4,0.06153846153846154,0.4806044053715633
+1,"Lower activity, higher sleep score days",87,1,0.011494252873563218,0.44792865962004413
+2,Lower sleep score days,24,0,0.0,0.45309671683518893
+3,"Higher activity, lower stress days",92,13,0.14130434782608695,0.48014930486827245

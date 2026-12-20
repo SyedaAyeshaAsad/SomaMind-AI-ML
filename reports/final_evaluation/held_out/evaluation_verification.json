@@ -1,0 +1,32 @@
+{
+  "task": "4.5",
+  "freeze_sha256": "c316c1ba79fed32c963102bfd2ca5a5078d4cb41fcb86c7abea38124c1643d24",
+  "runtime_receipt_sha256": "23c991f492742ee1591c95ccf1ac5555e079553355eaaf4c121eaf19ecee4500",
+  "evaluation_source_sha256": "1992bdb4ec23923d9d516f31f59150da849fa15b43aa2250a872c1600cbe3ad8",
+  "attempt_sha256": "d6b92a657ab4b8ceb63fd22a2f87414e5de79d036c4d7914792b90da8ab817f8",
+  "held_out_scored": true,
+  "held_out_rows": 268,
+  "held_out_participants": 7,
+  "model_fitted": false,
+  "history_audited_days": 268,
+  "output_sha256": {
+    "anomaly_by_cluster.csv": "d7a3ba1853a68aea621eae18a4a121b990f31fee2a34840049b5bc4a984f03fd",
+    "anomaly_histogram.csv": "0c2bc4143354af8f85cab0b56a13b95929017ba298a10341c58555e7cfb61f08",
+    "anomaly_score_distribution.csv": "d631d3e960f7ab2b76c1d43ce3525f102f7107aaabfbf2d9b2a54b19abcfdaa1",
+    "anomaly_summary.csv": "5e6f484f3a4bcd5d974b0fed935d94601eaa98fb8e46d6cb4668aa866df645a7",
+    "clustering_summary.csv": "e84db0ad3b02e322b96f265b917dbc857b988087e5953d3dd6aad5df79b56448",
+    "cluster_profiles.csv": "c72216a29407802971aba7e4d6770335ccd4c1223528a84a10f8fb4cbfa3b52f",
+    "cluster_representation.csv": "bcdccb54587458f33ca39739c849eace07075590eed49eaaccb635a5b6afc6c2",
+    "comparison_summary.csv": "35538328f9ab0a0117d66c10377724d3870a4c4e766ad73daed37e8e1811600d",
+    "held_out_overview.png": "d896ce0ef04734b6a5bb2a4f9bc0e1bd04e40b3424dfc928663806fb812e4eeb",
+    "held_out_summary.md": "7cd8c3079bc1fe68dc80c8385671c86e1de069dac7a94e7000b2821e511fa234",
+    "paired_flags.csv": "222841a0b5a0541f1516c618aefd240d30ae12cb519b3c67986772692c867a38",
+    "personal_feature_summary.csv": "bec37e921a8ca37f78bbd5b87580b7b9cfbf2f4da1cf9f2d859a5d0d826da0dc",
+    "personal_outcomes.csv": "8a560e49bcc2fb58f7fba99f215b832ab4716aafd1b003db7b787ae43d493a79",
+    "personal_summary.csv": "e61d662a848e7e607c549a0ccd690dac668d83dd3e79244136e999cc9be8700f",
+    "silhouette_distribution.csv": "703f3fb2d39960b5ba46c21f354f93e06deed2ee655fa75d1e0b61d5d7c633e4",
+    "transition_counts.csv": "895b375bed2a0d8fb0f349e62b3829f2ffd310a3a62a8cf2816eef9056825f19",
+    "transition_probabilities.csv": "7fe7dc579438bbf3dc3dc522b65473fb99a3d07db00286726ef02788c68377f0",
+    "transition_summary.csv": "1f3bd2747c38f9046e58229e79928cf4bc8b16084b999691c0d7ee871c6dec29"
+  }
+}

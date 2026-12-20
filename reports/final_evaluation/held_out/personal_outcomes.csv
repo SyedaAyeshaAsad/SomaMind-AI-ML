@@ -1,0 +1,5 @@
+status,days,population_flags,population_flag_rate
+not_flagged,170,12,0.07058823529411765
+flagged,17,3,0.17647058823529413
+insufficient_history,81,3,0.037037037037037035
+indeterminate,0,0,

@@ -1,0 +1,35 @@
+{
+  "checks_passed": true,
+  "cluster_counts": [
+    177,
+    252,
+    169,
+    184
+  ],
+  "compatibility_source_sha256": "71264ce73799658280120febd1c41989a51b389447f1ba4657040393c39531d0",
+  "current_runtime": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "python": "3.14.0",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "development_anomaly_flags": 40,
+  "development_rows": 782,
+  "freeze_sha256": "c316c1ba79fed32c963102bfd2ca5a5078d4cb41fcb86c7abea38124c1643d24",
+  "held_out_scored": false,
+  "inertia_per_row": 1.314764010148451,
+  "limitations": "Aggregate development checks, not proof of bit-identical individual predictions.",
+  "model_fitted": false,
+  "original_runtime": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "python": "3.13.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "silhouette": 0.2950570734743328,
+  "task": "4.4"
+}

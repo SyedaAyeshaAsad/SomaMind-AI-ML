@@ -1,0 +1,4 @@
+feature,assessed,flags,above,below,zero_mad_match,zero_mad_change,insufficient
+daily_steps,427,10,7,3,0,0,355
+sleep_score,427,4,1,3,0,0,355
+stress_score,422,26,26,0,1,5,355

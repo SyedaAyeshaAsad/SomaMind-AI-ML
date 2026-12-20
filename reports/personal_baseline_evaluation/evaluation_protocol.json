@@ -1,0 +1,43 @@
+{
+  "task": "4.3",
+  "partition": "development_only",
+  "held_out_scored": false,
+  "primary": {
+    "min_history": 14,
+    "max_history": 30,
+    "lookback_days": 60,
+    "threshold": 3.5
+  },
+  "thresholds": [
+    3.0,
+    3.5,
+    4.0
+  ],
+  "history_minima": [
+    7,
+    14,
+    30
+  ],
+  "lookbacks": [
+    30,
+    60,
+    90
+  ],
+  "scale": 1.4826,
+  "window": "same participant, [date-lookback,date), latest 30 eligible dates",
+  "audit": "counts and endpoints for each feature and setting",
+  "audited_day_settings": 21114,
+  "fold_role": "descriptive grouping only",
+  "runtime": {
+    "python": "3.14.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "dataset_sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+  "split_sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3",
+  "fold_manifest_sha256": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+  "verification": "local training plan and split checked"
+}

@@ -1,0 +1,161 @@
+{
+  "fingerprints": {
+    "dataset": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+    "model_artifacts": {
+      "anomaly": "ffb53e1a447019c092cdcf750925fff374796269bf50dea4b942413bd594ac59",
+      "clustering": "d3364870606254544fa6bcdb3b3a80f65b08e00fefe7e71bc6d5ee1e625acd36"
+    },
+    "model_metadata": "9f82fd5ad6bfee86446958c30c36b061a351ef56c3f56fa446d07b7fb1f573da",
+    "reviewed_evidence_text": {
+      "anomaly_evaluation/anomaly_evaluation_summary.md": "74633e33558123f8c62a4d8fa461f1750abc5ecaf5e88b2fd88c18999b2b0626",
+      "anomaly_evaluation/coverage_sensitivity.csv": "700beb7101d46a0720751927a0ba5f9af8b12aad95b71326a6c1fc46dd75b453",
+      "anomaly_evaluation/evaluation_protocol.json": "5e90bbe4a216a865ecf9daaa951f56375be6a01b1f7a3881923ed799b67cb693",
+      "anomaly_evaluation/original_summary.csv": "80f67a5f92cb3877a752f4412aac5b9225cc64c490f17b68fadb76e7a9abfa7f",
+      "anomaly_evaluation/scenario_summary.csv": "d07b59e064fc93e8a721ebaa90adb54bc2e95860de08e65ae95367086baff9a4",
+      "anomaly_evaluation/threshold_sensitivity.csv": "d10c661d61855184114a848ee6a0246ab7fe4c18ae546dd6a97332fdd8cc1b02",
+      "clustering_evaluation/centroid_shifts.csv": "55f4c51bc5736af78c09bdfe74ded3e9625af8a9ad0b69de1925f24830194da0",
+      "clustering_evaluation/clustering_evaluation_summary.md": "a45fbfb32eb007cca31808542a07aad79c6b31a7af6516cb1101bc0eaaba7b0a",
+      "clustering_evaluation/coverage_sensitivity.csv": "6d9233f05d563faa371a38b343583e92f27a1eb385c52b8bd21eebe795793160",
+      "clustering_evaluation/evaluation_protocol.json": "c6c8edbecb5b2347d0e89a60b46f9df31cc1fd4b6f48ea5a0fc2bdd4679e8799",
+      "clustering_evaluation/fold_metrics.csv": "e1be5325e190303d62311afd2929c7f914b129fd81f7c6460340e99e12aa320d",
+      "clustering_evaluation/transition_summary.csv": "10dd74bfda671416707293fecfc6442a28c53a7327dfb869df236a8416ef1e2c",
+      "clustering_evaluation/validation_profiles.csv": "1ef7c4e9bf848dc3a41e23575ee1040e95cea45893ff5e353f20822c5de32169",
+      "personal_baseline_evaluation/evaluation_protocol.json": "221ce81fa4c4e04ecdc3405ca2b68a2301c559d8a931f4fe3ea0c95402d8edcf",
+      "personal_baseline_evaluation/feature_summary.csv": "73c55f79d88975988a6696e18eb83d91a77ee90ad77e74d05e01ce95173030cf",
+      "personal_baseline_evaluation/fold_summary.csv": "b3486bb2ac33ee9ee21d61b2bf6a72e8c30a312336818dbe798c7a4a2b3f0796",
+      "personal_baseline_evaluation/personal_evaluation_summary.md": "4303aa2768c447837f8ceaa3b7e38985bedee86738126376d8da57a375f17dec",
+      "personal_baseline_evaluation/sensitivity_grid.csv": "ec6425641ce358afc5d3ce38cbd45870638d5b3e84cf993558870abe2c3e6722"
+    },
+    "selection_sources": {
+      "anomaly_selection": "61e4a15a48ba768d0697bbe6d6fbf1668f89b48e8e7ab7a417c97e2f9259a75d",
+      "clustering_candidates": "d230af5767530659aee3472f685e76398de90d3f85282e6565747ed7de5650a6",
+      "clustering_selection": "26a61dd8d8ea1fb798556db606a3992fa6fc1653ca24942e9aa5f0e5a52dda05",
+      "fold_manifest": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+      "personal_selection": "c05f3b01d65742c4a0ca40fd610fdd33f6c516ef53a52611bef1b3caf5e31a31"
+    },
+    "source_code": {
+      "anomaly_detection.py": "6ae4068c9f286805a3d76334f16fb7c124444b4d88548bb1edf53cd16e7315f5",
+      "anomaly_evaluation.py": "76556cdca17e738bdf3267e9243b40f8262882439da789f36a0d2c8e5283b3a2",
+      "clustering.py": "7df0d6c6a7461eb1f74e650f40f30b930e7887eae95074cc2007cd4c1d232ec6",
+      "clustering_evaluation.py": "2faf5a86150b8ea67e5a7326d991b052979ecb94a5ba794ad244bf6106e5dab9",
+      "config.py": "38b85ba7435be59fa3ab43659d8af4af8872af9c6477682051982e0cbc0afc02",
+      "final_evaluation_freeze.py": "d7b4e52937b22f564ed030dbc6d2e0fb79099e9c725ba72c64af7fee64eee627",
+      "inference.py": "c88152370bcaa0d644ce9df46c7264af4867a60027a19bb997df31def8796210",
+      "personal_baseline.py": "d5d089ea0700a6a37a9d2b166bd7b492debafc8244721b217c27fd88f8f57efb",
+      "personal_baseline_evaluation.py": "5624d7b278954e4f38065a26e01ca59a0afdb9de65bbc341047cb5bf12730013",
+      "preprocessing.py": "96d485c62dfa5a81eb2701210c23c1dd2a6a12cb526debc598af61147b093550",
+      "train.py": "d2ae7db1286cef2f9b24f8d2f58996d5d5752f938cd6fb1a235bfd7d615dc275"
+    },
+    "split": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3"
+  },
+  "held_out_authorized": false,
+  "held_out_scored": false,
+  "model_fitted": false,
+  "protocol": {
+    "anomaly": {
+      "contamination": 0.05,
+      "feature_set": "A",
+      "flag_rule": "Use existing score_observations; higher score is more unusual; original decision_function < 0 is flagged.",
+      "max_samples": 256,
+      "n_estimators": 200,
+      "random_state": 42,
+      "threshold": 0.5785098123711094
+    },
+    "clustering": {
+      "algorithm": "lloyd",
+      "feature_set": "A",
+      "max_iter": 300,
+      "n_clusters": 4,
+      "n_init": 20,
+      "random_state": 42
+    },
+    "eligibility": "Use the original processed dataset unchanged; minimum 480 recorded activity minutes; existing ambiguity and completeness exclusions.",
+    "evaluation": {
+      "anomaly": [
+        "flag count and rate over all 268 eligible days",
+        "equal-person flag rate",
+        "score distribution",
+        "per-cluster flag rate and counts"
+      ],
+      "authorization": "Separate subsequent task; freeze itself never scores held-out rows.",
+      "clustering": [
+        "occupancy counts and shares including empty clusters",
+        "participant representation and equal-person shares",
+        "silhouette and negative silhouette share in frozen scaled space (undefined if invalid label count)",
+        "mean squared distance to assigned frozen centroids",
+        "original-unit feature means by fixed cluster ID",
+        "adjacent calendar-day transitions only; gaps excluded"
+      ],
+      "comparison": [
+        "paired population/personal 2x2 counts only on determinate personal days",
+        "agreement and Jaccard with explicit denominators (undefined if denominator zero)",
+        "population flag rate on personal unavailable days separately"
+      ],
+      "exports": "Aggregate tables and plots, protocol fingerprint, verification summary; participant-day data stays local. Record any failure, no silent fallback.",
+      "interpretation": "Descriptive only; no verified anomaly labels, no accuracy/precision/recall/false-positive or clinical claims. Do not select thresholds after viewing held-out results.",
+      "personal": [
+        "four outcome counts and availability over all eligible days",
+        "flag rate among determinate outcomes",
+        "equal-person flag rate among participants with decisions",
+        "feature flags and directions",
+        "zero-MAD cases and history audit"
+      ],
+      "population": "Load trusted unchanged Task 3.5 pipelines in the original compatible runtime. Transform/predict only on held-out rows. Never fit, recalibrate, align on held-out data or select configurations."
+    },
+    "features": [
+      "daily_steps",
+      "sleep_score",
+      "stress_score"
+    ],
+    "personal": {
+      "decision": "Any definite flag => flagged; all three assessable and unflagged => unflagged; otherwise insufficient history or indeterminate. Strict abs(robust z) > 3.5.",
+      "lookback_days": 60,
+      "mad_scale": 1.4826,
+      "max_history": 30,
+      "min_history": 14,
+      "threshold": 3.5,
+      "window": "Same participant, [date-60 days,date), latest 30 eligible dates."
+    },
+    "scope": {
+      "development": {
+        "days": 782,
+        "participants": 25
+      },
+      "held_out": {
+        "days": 268,
+        "participants": 7
+      }
+    }
+  },
+  "runtime": {
+    "action": "Use and verify original training environment before scoring; do not edit metadata or retrain to bypass this gate.",
+    "current": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "python": "3.14.0",
+      "scikit_learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "gate_passed": false,
+    "local_metadata": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "python": "3.13.1",
+      "scikit_learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "reviewed_training": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "python": "3.13.1",
+      "scikit_learn": "1.9.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "schema_version": 1,
+  "state": "configuration_frozen",
+  "task": "4.4"
+}
