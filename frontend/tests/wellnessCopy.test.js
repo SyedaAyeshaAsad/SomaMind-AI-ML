@@ -28,7 +28,7 @@ test('feature copy preserves null, zero-MAD and statistical flag semantics',()=>
  assert.equal(featureCopy({status:'insufficient_history',flagged:null}),'Not enough earlier records')
 })
 test('friendly navigation preserves existing stable hash routes',()=>{
- assert.deepEqual(PAGES.map(p=>p.label),['My Wellness','Wellness Patterns','Daily Log','Daily Insights'])
+ assert.deepEqual(PAGES.map(p=>p.label),['Wellness Coach','My Wellness','Wellness Patterns','Daily Log','Daily Insights'])
  assert.equal(pageHref('unusual-day'),'#/unusual-day')
  assert.equal(readinessCopy('unavailable'),'Day check unavailable')
 })

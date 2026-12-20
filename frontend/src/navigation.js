@@ -1,4 +1,5 @@
 export const PAGES = Object.freeze([
+  { id: 'wellness-coach', label: 'Wellness Coach' },
   { id: 'overview', label: 'My Wellness' },
   { id: 'patterns', label: 'Wellness Patterns' },
   { id: 'daily-log', label: 'Daily Log' },

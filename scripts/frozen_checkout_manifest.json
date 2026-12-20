@@ -1,0 +1,258 @@
+{
+  "backend/app/data/development_patterns.json": {
+    "sha256": "a8be9deef78b9bee2b6767a335d8ac8c967da24e4183e044c8dff61898e355ed",
+    "eol": "lf"
+  },
+  "data/processed/daily_observations.csv": {
+    "sha256": "e6a9c17ace968ae77f71d7b8ef8ef874bac42b716937fcc7f155464ce98b1445",
+    "eol": "crlf"
+  },
+  "data/processed/participant_split.json": {
+    "sha256": "2d2d77e37f889135749d80e1638e02fa68dc23ea32beadb6bdc782c6b2d377f3",
+    "eol": "crlf"
+  },
+  "models/anomaly_pipeline.joblib": {
+    "sha256": "ffb53e1a447019c092cdcf750925fff374796269bf50dea4b942413bd594ac59",
+    "eol": "binary"
+  },
+  "models/clustering_pipeline.joblib": {
+    "sha256": "d3364870606254544fa6bcdb3b3a80f65b08e00fefe7e71bc6d5ee1e625acd36",
+    "eol": "binary"
+  },
+  "models/model_metadata.json": {
+    "sha256": "9f82fd5ad6bfee86446958c30c36b061a351ef56c3f56fa446d07b7fb1f573da",
+    "eol": "crlf"
+  },
+  "reports/anomaly/selection.json": {
+    "sha256": "61e4a15a48ba768d0697bbe6d6fbf1668f89b48e8e7ab7a417c97e2f9259a75d",
+    "eol": "crlf"
+  },
+  "reports/anomaly_evaluation/anomaly_evaluation_summary.md": {
+    "sha256": "74633e33558123f8c62a4d8fa461f1750abc5ecaf5e88b2fd88c18999b2b0626",
+    "eol": "lf"
+  },
+  "reports/anomaly_evaluation/coverage_sensitivity.csv": {
+    "sha256": "700beb7101d46a0720751927a0ba5f9af8b12aad95b71326a6c1fc46dd75b453",
+    "eol": "lf"
+  },
+  "reports/anomaly_evaluation/evaluation_protocol.json": {
+    "sha256": "5e90bbe4a216a865ecf9daaa951f56375be6a01b1f7a3881923ed799b67cb693",
+    "eol": "lf"
+  },
+  "reports/anomaly_evaluation/original_summary.csv": {
+    "sha256": "80f67a5f92cb3877a752f4412aac5b9225cc64c490f17b68fadb76e7a9abfa7f",
+    "eol": "lf"
+  },
+  "reports/anomaly_evaluation/scenario_summary.csv": {
+    "sha256": "d07b59e064fc93e8a721ebaa90adb54bc2e95860de08e65ae95367086baff9a4",
+    "eol": "lf"
+  },
+  "reports/anomaly_evaluation/threshold_sensitivity.csv": {
+    "sha256": "d10c661d61855184114a848ee6a0246ab7fe4c18ae546dd6a97332fdd8cc1b02",
+    "eol": "lf"
+  },
+  "reports/clustering/candidate_summary.csv": {
+    "sha256": "d230af5767530659aee3472f685e76398de90d3f85282e6565747ed7de5650a6",
+    "eol": "crlf"
+  },
+  "reports/clustering/fold_manifest.json": {
+    "sha256": "4af285e8374ed63d325d66799c5dd90f11468973e14065da06502bc43db95bcb",
+    "eol": "crlf"
+  },
+  "reports/clustering/selection.json": {
+    "sha256": "26a61dd8d8ea1fb798556db606a3992fa6fc1653ca24942e9aa5f0e5a52dda05",
+    "eol": "crlf"
+  },
+  "reports/clustering_evaluation/centroid_shifts.csv": {
+    "sha256": "55f4c51bc5736af78c09bdfe74ded3e9625af8a9ad0b69de1925f24830194da0",
+    "eol": "lf"
+  },
+  "reports/clustering_evaluation/clustering_evaluation_summary.md": {
+    "sha256": "a45fbfb32eb007cca31808542a07aad79c6b31a7af6516cb1101bc0eaaba7b0a",
+    "eol": "lf"
+  },
+  "reports/clustering_evaluation/coverage_sensitivity.csv": {
+    "sha256": "6d9233f05d563faa371a38b343583e92f27a1eb385c52b8bd21eebe795793160",
+    "eol": "lf"
+  },
+  "reports/clustering_evaluation/evaluation_protocol.json": {
+    "sha256": "c6c8edbecb5b2347d0e89a60b46f9df31cc1fd4b6f48ea5a0fc2bdd4679e8799",
+    "eol": "lf"
+  },
+  "reports/clustering_evaluation/fold_metrics.csv": {
+    "sha256": "e1be5325e190303d62311afd2929c7f914b129fd81f7c6460340e99e12aa320d",
+    "eol": "lf"
+  },
+  "reports/clustering_evaluation/transition_summary.csv": {
+    "sha256": "10dd74bfda671416707293fecfc6442a28c53a7327dfb869df236a8416ef1e2c",
+    "eol": "lf"
+  },
+  "reports/clustering_evaluation/validation_profiles.csv": {
+    "sha256": "1ef7c4e9bf848dc3a41e23575ee1040e95cea45893ff5e353f20822c5de32169",
+    "eol": "lf"
+  },
+  "reports/final_evaluation/evaluation_freeze.json": {
+    "sha256": "c316c1ba79fed32c963102bfd2ca5a5078d4cb41fcb86c7abea38124c1643d24",
+    "eol": "lf"
+  },
+  "reports/final_evaluation/held_out/anomaly_by_cluster.csv": {
+    "sha256": "d7a3ba1853a68aea621eae18a4a121b990f31fee2a34840049b5bc4a984f03fd",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/anomaly_histogram.csv": {
+    "sha256": "0c2bc4143354af8f85cab0b56a13b95929017ba298a10341c58555e7cfb61f08",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/anomaly_score_distribution.csv": {
+    "sha256": "d631d3e960f7ab2b76c1d43ce3525f102f7107aaabfbf2d9b2a54b19abcfdaa1",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/anomaly_summary.csv": {
+    "sha256": "5e6f484f3a4bcd5d974b0fed935d94601eaa98fb8e46d6cb4668aa866df645a7",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/cluster_profiles.csv": {
+    "sha256": "c72216a29407802971aba7e4d6770335ccd4c1223528a84a10f8fb4cbfa3b52f",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/cluster_representation.csv": {
+    "sha256": "bcdccb54587458f33ca39739c849eace07075590eed49eaaccb635a5b6afc6c2",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/clustering_summary.csv": {
+    "sha256": "e84db0ad3b02e322b96f265b917dbc857b988087e5953d3dd6aad5df79b56448",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/comparison_summary.csv": {
+    "sha256": "35538328f9ab0a0117d66c10377724d3870a4c4e766ad73daed37e8e1811600d",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/evaluation_verification.json": {
+    "sha256": "3f1e101331dee45fd8da7f7e06571d41a9e61ea22941d2cdfb05411b527c3365",
+    "eol": "lf"
+  },
+  "reports/final_evaluation/held_out/held_out_overview.png": {
+    "sha256": "d896ce0ef04734b6a5bb2a4f9bc0e1bd04e40b3424dfc928663806fb812e4eeb",
+    "eol": "binary"
+  },
+  "reports/final_evaluation/held_out/held_out_summary.md": {
+    "sha256": "7cd8c3079bc1fe68dc80c8385671c86e1de069dac7a94e7000b2821e511fa234",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/paired_flags.csv": {
+    "sha256": "222841a0b5a0541f1516c618aefd240d30ae12cb519b3c67986772692c867a38",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/personal_feature_summary.csv": {
+    "sha256": "bec37e921a8ca37f78bbd5b87580b7b9cfbf2f4da1cf9f2d859a5d0d826da0dc",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/personal_outcomes.csv": {
+    "sha256": "8a560e49bcc2fb58f7fba99f215b832ab4716aafd1b003db7b787ae43d493a79",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/personal_summary.csv": {
+    "sha256": "e61d662a848e7e607c549a0ccd690dac668d83dd3e79244136e999cc9be8700f",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/silhouette_distribution.csv": {
+    "sha256": "703f3fb2d39960b5ba46c21f354f93e06deed2ee655fa75d1e0b61d5d7c633e4",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/transition_counts.csv": {
+    "sha256": "895b375bed2a0d8fb0f349e62b3829f2ffd310a3a62a8cf2816eef9056825f19",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/transition_probabilities.csv": {
+    "sha256": "7fe7dc579438bbf3dc3dc522b65473fb99a3d07db00286726ef02788c68377f0",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out/transition_summary.csv": {
+    "sha256": "1f3bd2747c38f9046e58229e79928cf4bc8b16084b999691c0d7ee871c6dec29",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/held_out_attempt.json": {
+    "sha256": "d6b92a657ab4b8ceb63fd22a2f87414e5de79d036c4d7914792b90da8ab817f8",
+    "eol": "crlf"
+  },
+  "reports/final_evaluation/runtime_compatibility.json": {
+    "sha256": "23c991f492742ee1591c95ccf1ac5555e079553355eaaf4c121eaf19ecee4500",
+    "eol": "lf"
+  },
+  "reports/personal_baseline/selection.json": {
+    "sha256": "c05f3b01d65742c4a0ca40fd610fdd33f6c516ef53a52611bef1b3caf5e31a31",
+    "eol": "crlf"
+  },
+  "reports/personal_baseline_evaluation/evaluation_protocol.json": {
+    "sha256": "221ce81fa4c4e04ecdc3405ca2b68a2301c559d8a931f4fe3ea0c95402d8edcf",
+    "eol": "lf"
+  },
+  "reports/personal_baseline_evaluation/feature_summary.csv": {
+    "sha256": "73c55f79d88975988a6696e18eb83d91a77ee90ad77e74d05e01ce95173030cf",
+    "eol": "lf"
+  },
+  "reports/personal_baseline_evaluation/fold_summary.csv": {
+    "sha256": "b3486bb2ac33ee9ee21d61b2bf6a72e8c30a312336818dbe798c7a4a2b3f0796",
+    "eol": "lf"
+  },
+  "reports/personal_baseline_evaluation/personal_evaluation_summary.md": {
+    "sha256": "4303aa2768c447837f8ceaa3b7e38985bedee86738126376d8da57a375f17dec",
+    "eol": "lf"
+  },
+  "reports/personal_baseline_evaluation/sensitivity_grid.csv": {
+    "sha256": "ec6425641ce358afc5d3ce38cbd45870638d5b3e84cf993558870abe2c3e6722",
+    "eol": "lf"
+  },
+  "src/anomaly_detection.py": {
+    "sha256": "6ae4068c9f286805a3d76334f16fb7c124444b4d88548bb1edf53cd16e7315f5",
+    "eol": "crlf"
+  },
+  "src/anomaly_evaluation.py": {
+    "sha256": "76556cdca17e738bdf3267e9243b40f8262882439da789f36a0d2c8e5283b3a2",
+    "eol": "lf"
+  },
+  "src/clustering.py": {
+    "sha256": "7df0d6c6a7461eb1f74e650f40f30b930e7887eae95074cc2007cd4c1d232ec6",
+    "eol": "crlf"
+  },
+  "src/clustering_evaluation.py": {
+    "sha256": "2faf5a86150b8ea67e5a7326d991b052979ecb94a5ba794ad244bf6106e5dab9",
+    "eol": "lf"
+  },
+  "src/config.py": {
+    "sha256": "38b85ba7435be59fa3ab43659d8af4af8872af9c6477682051982e0cbc0afc02",
+    "eol": "crlf"
+  },
+  "src/final_evaluation_freeze.py": {
+    "sha256": "d7b4e52937b22f564ed030dbc6d2e0fb79099e9c725ba72c64af7fee64eee627",
+    "eol": "lf"
+  },
+  "src/held_out_evaluation.py": {
+    "sha256": "1992bdb4ec23923d9d516f31f59150da849fa15b43aa2250a872c1600cbe3ad8",
+    "eol": "lf"
+  },
+  "src/inference.py": {
+    "sha256": "c88152370bcaa0d644ce9df46c7264af4867a60027a19bb997df31def8796210",
+    "eol": "crlf"
+  },
+  "src/personal_baseline.py": {
+    "sha256": "d5d089ea0700a6a37a9d2b166bd7b492debafc8244721b217c27fd88f8f57efb",
+    "eol": "crlf"
+  },
+  "src/personal_baseline_evaluation.py": {
+    "sha256": "5624d7b278954e4f38065a26e01ca59a0afdb9de65bbc341047cb5bf12730013",
+    "eol": "lf"
+  },
+  "src/preprocessing.py": {
+    "sha256": "96d485c62dfa5a81eb2701210c23c1dd2a6a12cb526debc598af61147b093550",
+    "eol": "crlf"
+  },
+  "src/runtime_compatibility.py": {
+    "sha256": "71264ce73799658280120febd1c41989a51b389447f1ba4657040393c39531d0",
+    "eol": "lf"
+  },
+  "src/train.py": {
+    "sha256": "d2ae7db1286cef2f9b24f8d2f58996d5d5752f938cd6fb1a235bfd7d615dc275",
+    "eol": "crlf"
+  }
+}

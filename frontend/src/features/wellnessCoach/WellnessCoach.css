@@ -1,0 +1,17 @@
+.sm1-wellness-coach{display:flex;flex-direction:column;gap:18px;min-width:0}
+.sm1-wellness-coach .sm1-header h1{font-size:clamp(29px,4vw,36px);line-height:1.2;color:#244b3e;margin-bottom:7px}
+.sm1-wellness-coach .sm1-header p,.sm1-wellness-coach .sm1-note{font-size:14px;color:var(--sm2-muted)}
+.sm1-wellness-coach form{display:grid;gap:12px;margin-top:18px}
+.sm1-wellness-coach label{font-size:14px;font-weight:600}
+.sm1-wellness-coach textarea{display:block;width:100%;min-width:0;resize:vertical;border:1px solid #d5e0da;border-radius:10px;padding:14px;color:var(--sm2-text);background:white;font:inherit}
+.sm1-wellness-coach .sm1-primary{justify-self:start;border:0;border-radius:9px;padding:10px 20px;background:var(--sm2-primary);color:white;font-weight:600}
+.sm1-wellness-coach .sm1-primary:disabled{opacity:.6}
+.sm1-wellness-coach .sm1-message{margin-top:14px;background:#fff3dc;color:#79500e;padding:12px;border-radius:9px}
+.sm1-wellness-coach .sm1-result{display:flex;flex-direction:column;gap:15px}
+.sm1-wellness-coach .sm1-match{background:var(--sm2-soft)}
+.sm1-wellness-coach .sm1-pillar-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sm1-wellness-coach .sm1-pillar{min-width:0}
+.sm1-wellness-coach .sm1-pillar h2{color:#2c7058}
+.sm1-wellness-coach .sm1-pillar ul{padding-left:20px;margin:12px 0 0;font-size:15px}
+.sm1-wellness-coach .sm1-pillar li+li{margin-top:8px}
+@media(max-width:700px){.sm1-wellness-coach .sm1-pillar-grid{grid-template-columns:1fr}.sm1-wellness-coach .sm1-primary{width:100%}}

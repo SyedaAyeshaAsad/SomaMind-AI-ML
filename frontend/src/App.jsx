@@ -5,9 +5,10 @@ import PersonalOverview from './pages/PersonalOverview.jsx'
 import DiscoverPatterns from './pages/DiscoverPatterns.jsx'
 import DailyLog from './pages/DailyLog.jsx'
 import UnusualDayCheck from './pages/UnusualDayCheck.jsx'
+import WellnessCoach from './features/wellnessCoach/WellnessCoach.jsx'
 import './App.css'
 
-const pageComponents = { overview: PersonalOverview, patterns: DiscoverPatterns, 'daily-log': DailyLog, 'unusual-day': UnusualDayCheck }
+const pageComponents = { 'wellness-coach': WellnessCoach, overview: PersonalOverview, patterns: DiscoverPatterns, 'daily-log': DailyLog, 'unusual-day': UnusualDayCheck }
 
 export default function App() {
   const [page, setPage] = useState(() => pageFromHash(window.location.hash))
