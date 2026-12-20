@@ -114,6 +114,35 @@ flowchart LR
     E --> F["6. API Response<br/>Prediction & Score"]
     F --> G(["7. Display Results<br/>React Frontend UI"])
 ```
+## Running the Application Locally
+### Requirements:
+1. Python 3.12
+2. Node.js and npm
+3. VS Code
+### Step 1: Start the Backend
+Backend URL:
+http://127.0.0.1:8000
+
+### Step 2: Start the Frontend
+Frontend URL:
+http://localhost:5173/
+
+## Future Development
+Planned improvements include:
+1. My Progress dashboard.
+2. Category frequency statistics.
+3. Progress visualisation.
+4. Somatic Streak tracking.
+5. Interactive stretching guides.
+6. Additional wellness categories.
+7. Further dataset improvements and model evaluation.
+
+## Disclaimer
+SomaMind AI/ML is an academic wellness support prototype. Its predictions and recommendations are intended for general informational and wellness awareness purposes only.
+The application does not diagnose, prevent, or treat medical conditions. Its recommendations are not a substitute for professional medical advice.
+
+## Project Status
+The current SomaSense AI prototype includes a working React frontend, FastAPI backend, trained Machine Learning model, and recommendation engine. The project is under active development, with additional dashboard and wellness features planned.
 
 
 
