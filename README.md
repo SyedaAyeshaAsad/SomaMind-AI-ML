@@ -40,8 +40,6 @@ The predicted context is used to retrieve suggestions from three predefined well
 
 The text classifier predicts a context rather than a medical condition or a directly learned treatment. The suggestion layer is kept separate and interpretable.
 
-Read more: [Project 1 documentation](project1/README.md).
-
 ### Project 2 — Wellness Patterns and Personalized Insights
 
 Project 2 analyzes daily steps, sleep score and self-reported stress to identify recurring patterns and provide two independent perspectives:
@@ -50,8 +48,6 @@ Project 2 analyzes daily steps, sleep score and self-reported stress to identify
 - **Personal comparison:** checks whether individual measurements differ substantially from a person's own earlier records.
 
 The application uses a four-cluster K-Means model, an Isolation Forest detector and a personal baseline based on the median and median absolute deviation (MAD). A minimum of 14 earlier recorded days is needed for personalized comparisons.
-
-Read more: [Project 2 documentation](docs/PROJECT2_README.md).
 
 ## Application Features
 
@@ -206,8 +202,6 @@ With the application running, FastAPI provides interactive API documentation:
 - Project 1: http://127.0.0.1:8000/docs
 - Project 2: http://127.0.0.1:8001/docs
 
-If the installation fails, check the exact Python runtime, package-index availability and the original model artifacts. Do not silently upgrade the scientific libraries or bypass the model verification checks. Additional manual setup and verification instructions are available in the [integration guide](README_INTEGRATION.md).
-
 ## Repository Structure
 
 ```text
@@ -226,8 +220,6 @@ SomaMind-AI-ML/
 ├── reports/                  # Research results, figures and verification records
 ├── scripts/                  # Artifact and runtime verification utilities
 ├── tests/                    # Python automated tests
-├── docs/
-│   └── PROJECT2_README.md
 ├── requirements-lock.txt      # Pinned Python dependencies
 ├── setup.bat
 ├── start.bat
