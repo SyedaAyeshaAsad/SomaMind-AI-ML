@@ -47,4 +47,3 @@ frontend/dist
 frontend/node_modules
 local_data
 verification
-*.bat
