@@ -96,14 +96,6 @@ flowchart TD
     B --> F
 ```
 
-| Service | Working directory | Local URL |
-| :--- | :--- | :--- |
-| Shared frontend | `frontend/` | http://127.0.0.1:5174 |
-| Project 1 API | `project1/` | http://127.0.0.1:8000 |
-| Project 2 API | Repository root | http://127.0.0.1:8001 |
-
-Models are loaded from saved Joblib artifacts; normal application usage does not retrain them. Project 2's personal observations are stored separately from the research data and fictional demonstration history.
-
 ## Technology Stack
 
 | Component | Technology |
